@@ -1,0 +1,3594 @@
+[
+  {
+    "slug": "agentic-ai-business-solutions-architect-ab-100",
+    "title": "Agentic AI Business Solutions Architect",
+    "examCode": "AB-100",
+    "category": "Agentic AI & Copilot Business Apps",
+    "subcategory": "Architecture",
+    "price": 40000,
+    "rating": 4.9,
+    "audience": "Business application architects, Copilot Studio builders, transformation leads, and consultants integrating agentic AI into Microsoft business solutions.",
+    "duration": "5 days",
+    "format": "Architect-led cohort, hands-on labs, and private enterprise delivery",
+    "level": "Advanced",
+    "role": "Solutions Architect",
+    "certifications": [
+      "AB-100 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-100/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-100",
+    "isFeatured": true,
+    "summary": "Build professional capability in Agentic AI Business Solutions Architect with official Microsoft Learn AB-100 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official AB-100 skills measured for Agentic AI Business Solutions Architect and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official AB-100 study guide walkthrough and role expectations",
+      "Core architecture workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to AB-100 objectives",
+      "Implement core architecture scenarios across agentic ai & copilot business apps",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official AB-100 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Prior hands-on delivery experience in the related Microsoft stack is strongly recommended.",
+      "Best suited for architects, leads, consultants, or specialist engineers handling production scenarios."
+    ],
+    "tools": [
+      "Microsoft 365 Copilot",
+      "Copilot Studio",
+      "Power Platform",
+      "Dynamics 365",
+      "Microsoft Entra ID"
+    ],
+    "learningModes": [
+      "Architect-led bootcamp",
+      "Private enterprise immersion",
+      "Fast-track expert cohort"
+    ]
+  },
+  {
+    "slug": "designing-and-building-integrated-ai-solutions-in-copilot-studio-ab-620",
+    "title": "Designing and Building Integrated AI Solutions in Copilot Studio",
+    "examCode": "AB-620",
+    "category": "Agentic AI & Copilot Business Apps",
+    "subcategory": "AI Engineering",
+    "price": 40000,
+    "rating": 4.9,
+    "audience": "Business application architects, Copilot Studio builders, transformation leads, and consultants integrating agentic AI into Microsoft business solutions.",
+    "duration": "5 days",
+    "format": "Architect-led cohort, hands-on labs, and private enterprise delivery",
+    "level": "Advanced",
+    "role": "Copilot Specialist",
+    "certifications": [
+      "AB-620 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-620/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-620",
+    "isFeatured": false,
+    "summary": "Build professional capability in Designing and Building Integrated AI Solutions in Copilot Studio with official Microsoft Learn AB-620 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official AB-620 skills measured for Designing and Building Integrated AI Solutions in Copilot Studio and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official AB-620 study guide walkthrough and role expectations",
+      "Core ai engineering workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to AB-620 objectives",
+      "Implement core ai engineering scenarios across agentic ai & copilot business apps",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official AB-620 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Prior hands-on delivery experience in the related Microsoft stack is strongly recommended.",
+      "Best suited for architects, leads, consultants, or specialist engineers handling production scenarios."
+    ],
+    "tools": [
+      "Microsoft 365 Copilot",
+      "Copilot Studio",
+      "Power Platform",
+      "Dynamics 365",
+      "Microsoft Entra ID"
+    ],
+    "learningModes": [
+      "Architect-led bootcamp",
+      "Private enterprise immersion",
+      "Fast-track expert cohort"
+    ]
+  },
+  {
+    "slug": "ai-business-professional-ab-730",
+    "title": "AI Business Professional",
+    "examCode": "AB-730",
+    "category": "Agentic AI & Copilot Business Apps",
+    "subcategory": "Business Readiness",
+    "price": 25000,
+    "rating": 4.7,
+    "audience": "Business application architects, Copilot Studio builders, transformation leads, and consultants integrating agentic AI into Microsoft business solutions.",
+    "duration": "2 days",
+    "format": "Foundation workshop, live online batch, and corporate starter program",
+    "level": "Beginner",
+    "role": "Business Professional",
+    "certifications": [
+      "AB-730 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-730/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-730",
+    "isFeatured": false,
+    "summary": "Build professional capability in AI Business Professional with official Microsoft Learn AB-730 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official AB-730 skills measured for AI Business Professional and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official AB-730 study guide walkthrough and role expectations",
+      "Core business readiness workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to AB-730 objectives",
+      "Implement core business readiness scenarios across agentic ai & copilot business apps",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official AB-730 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "No prior certification is required; basic digital or IT awareness is enough to get started.",
+      "Useful for students, freshers, and teams building structured Microsoft platform familiarity."
+    ],
+    "tools": [
+      "Microsoft 365 Copilot",
+      "Copilot Studio",
+      "Power Platform",
+      "Dynamics 365",
+      "Microsoft Entra ID"
+    ],
+    "learningModes": [
+      "Weekend foundation batch",
+      "Corporate awareness session",
+      "College-to-career bridge program"
+    ]
+  },
+  {
+    "slug": "ai-transformation-leader-ab-731",
+    "title": "AI Transformation Leader",
+    "examCode": "AB-731",
+    "category": "Agentic AI & Copilot Business Apps",
+    "subcategory": "Leadership",
+    "price": 40000,
+    "rating": 4.9,
+    "audience": "Business application architects, Copilot Studio builders, transformation leads, and consultants integrating agentic AI into Microsoft business solutions.",
+    "duration": "5 days",
+    "format": "Architect-led cohort, hands-on labs, and private enterprise delivery",
+    "level": "Advanced",
+    "role": "Transformation Leader",
+    "certifications": [
+      "AB-731 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-731/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-731",
+    "isFeatured": false,
+    "summary": "Build professional capability in AI Transformation Leader with official Microsoft Learn AB-731 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official AB-731 skills measured for AI Transformation Leader and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official AB-731 study guide walkthrough and role expectations",
+      "Core leadership workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to AB-731 objectives",
+      "Implement core leadership scenarios across agentic ai & copilot business apps",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official AB-731 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Prior hands-on delivery experience in the related Microsoft stack is strongly recommended.",
+      "Best suited for architects, leads, consultants, or specialist engineers handling production scenarios."
+    ],
+    "tools": [
+      "Microsoft 365 Copilot",
+      "Copilot Studio",
+      "Power Platform",
+      "Dynamics 365",
+      "Microsoft Entra ID"
+    ],
+    "learningModes": [
+      "Architect-led bootcamp",
+      "Private enterprise immersion",
+      "Fast-track expert cohort"
+    ]
+  },
+  {
+    "slug": "microsoft-365-copilot-and-agent-administration-fundamentals-ab-900",
+    "title": "Microsoft 365 Copilot and Agent Administration Fundamentals",
+    "examCode": "AB-900",
+    "category": "Agentic AI & Copilot Business Apps",
+    "subcategory": "Fundamentals",
+    "price": 25000,
+    "rating": 4.7,
+    "audience": "Business application architects, Copilot Studio builders, transformation leads, and consultants integrating agentic AI into Microsoft business solutions.",
+    "duration": "2 days",
+    "format": "Foundation workshop, live online batch, and corporate starter program",
+    "level": "Beginner",
+    "role": "Fundamentals",
+    "certifications": [
+      "AB-900 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-900/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-900",
+    "isFeatured": true,
+    "summary": "Build professional capability in Microsoft 365 Copilot and Agent Administration Fundamentals with official Microsoft Learn AB-900 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official AB-900 skills measured for Microsoft 365 Copilot and Agent Administration Fundamentals and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official AB-900 study guide walkthrough and role expectations",
+      "Core fundamentals workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to AB-900 objectives",
+      "Implement core fundamentals scenarios across agentic ai & copilot business apps",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official AB-900 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "No prior certification is required; basic digital or IT awareness is enough to get started.",
+      "Useful for students, freshers, and teams building structured Microsoft platform familiarity."
+    ],
+    "tools": [
+      "Microsoft 365 Copilot",
+      "Copilot Studio",
+      "Power Platform",
+      "Dynamics 365",
+      "Microsoft Entra ID"
+    ],
+    "learningModes": [
+      "Weekend foundation batch",
+      "Corporate awareness session",
+      "College-to-career bridge program"
+    ]
+  },
+  {
+    "slug": "azure-ai-engineer-ai102",
+    "title": "Designing and Implementing a Microsoft Azure AI Solution",
+    "examCode": "AI-102",
+    "category": "Azure AI & Foundry",
+    "subcategory": "AI Engineering",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "AI engineers, app developers, solution designers, and innovation teams building Azure AI and Foundry workloads.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "AI Engineer",
+    "certifications": [
+      "AI-102 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-102/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-102",
+    "isFeatured": true,
+    "statusNote": "Microsoft Learn notes that AI-102 retires on June 30, 2026.",
+    "summary": "Build professional capability in Designing and Implementing a Microsoft Azure AI Solution with official Microsoft Learn AI-102 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official AI-102 skills measured for Designing and Implementing a Microsoft Azure AI Solution and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official AI-102 study guide walkthrough and role expectations",
+      "Core ai engineering workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to AI-102 objectives",
+      "Implement core ai engineering scenarios across azure ai & foundry",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official AI-102 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Azure AI Foundry",
+      "Azure OpenAI",
+      "Azure AI Search",
+      "Prompt Flow",
+      "Azure AI Services"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "developing-ai-apps-and-agents-on-azure-ai-103",
+    "title": "Developing AI Apps and Agents on Azure",
+    "examCode": "AI-103",
+    "category": "Azure AI & Foundry",
+    "subcategory": "AI App Development",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "AI engineers, app developers, solution designers, and innovation teams building Azure AI and Foundry workloads.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "AI App Developer",
+    "certifications": [
+      "AI-103 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-103/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103",
+    "isFeatured": false,
+    "summary": "Build professional capability in Developing AI Apps and Agents on Azure with official Microsoft Learn AI-103 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official AI-103 skills measured for Developing AI Apps and Agents on Azure and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official AI-103 study guide walkthrough and role expectations",
+      "Core ai app development workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to AI-103 objectives",
+      "Implement core ai app development scenarios across azure ai & foundry",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official AI-103 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Azure AI Foundry",
+      "Azure OpenAI",
+      "Azure AI Search",
+      "Prompt Flow",
+      "Azure AI Services"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "operationalizing-machine-learning-and-generative-ai-solutions-ai-300",
+    "title": "Operationalizing Machine Learning and Generative AI Solutions",
+    "examCode": "AI-300",
+    "category": "Azure AI & Foundry",
+    "subcategory": "AI Engineering",
+    "price": 40000,
+    "rating": 4.9,
+    "audience": "AI engineers, app developers, solution designers, and innovation teams building Azure AI and Foundry workloads.",
+    "duration": "5 days",
+    "format": "Architect-led cohort, hands-on labs, and private enterprise delivery",
+    "level": "Advanced",
+    "role": "ML & GenAI Engineer",
+    "certifications": [
+      "AI-300 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-300/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-300",
+    "isFeatured": true,
+    "summary": "Build professional capability in Operationalizing Machine Learning and Generative AI Solutions with official Microsoft Learn AI-300 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official AI-300 skills measured for Operationalizing Machine Learning and Generative AI Solutions and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official AI-300 study guide walkthrough and role expectations",
+      "Core ai engineering workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to AI-300 objectives",
+      "Implement core ai engineering scenarios across azure ai & foundry",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official AI-300 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Prior hands-on delivery experience in the related Microsoft stack is strongly recommended.",
+      "Best suited for architects, leads, consultants, or specialist engineers handling production scenarios."
+    ],
+    "tools": [
+      "Azure AI Foundry",
+      "Azure OpenAI",
+      "Azure AI Search",
+      "Prompt Flow",
+      "Azure AI Services"
+    ],
+    "learningModes": [
+      "Architect-led bootcamp",
+      "Private enterprise immersion",
+      "Fast-track expert cohort"
+    ]
+  },
+  {
+    "slug": "microsoft-azure-ai-fundamentals-ai-900",
+    "title": "Microsoft Azure AI Fundamentals",
+    "examCode": "AI-900",
+    "category": "Azure AI & Foundry",
+    "subcategory": "Fundamentals",
+    "price": 25000,
+    "rating": 4.7,
+    "audience": "AI engineers, app developers, solution designers, and innovation teams building Azure AI and Foundry workloads.",
+    "duration": "2 days",
+    "format": "Foundation workshop, live online batch, and corporate starter program",
+    "level": "Beginner",
+    "role": "Fundamentals",
+    "certifications": [
+      "AI-900 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-900/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-900",
+    "isFeatured": false,
+    "summary": "Build professional capability in Microsoft Azure AI Fundamentals with official Microsoft Learn AI-900 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official AI-900 skills measured for Microsoft Azure AI Fundamentals and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official AI-900 study guide walkthrough and role expectations",
+      "Core fundamentals workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to AI-900 objectives",
+      "Implement core fundamentals scenarios across azure ai & foundry",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official AI-900 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "No prior certification is required; basic digital or IT awareness is enough to get started.",
+      "Useful for students, freshers, and teams building structured Microsoft platform familiarity."
+    ],
+    "tools": [
+      "Azure AI Foundry",
+      "Azure OpenAI",
+      "Azure AI Search",
+      "Prompt Flow",
+      "Azure AI Services"
+    ],
+    "learningModes": [
+      "Weekend foundation batch",
+      "Corporate awareness session",
+      "College-to-career bridge program"
+    ]
+  },
+  {
+    "slug": "microsoft-azure-ai-fundamentals-ai-901",
+    "title": "Microsoft Azure AI Fundamentals",
+    "examCode": "AI-901",
+    "category": "Azure AI & Foundry",
+    "subcategory": "Fundamentals",
+    "price": 25000,
+    "rating": 4.7,
+    "audience": "AI engineers, app developers, solution designers, and innovation teams building Azure AI and Foundry workloads.",
+    "duration": "2 days",
+    "format": "Foundation workshop, live online batch, and corporate starter program",
+    "level": "Beginner",
+    "role": "Fundamentals",
+    "certifications": [
+      "AI-901 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-901/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-901",
+    "isFeatured": false,
+    "summary": "Build professional capability in Microsoft Azure AI Fundamentals with official Microsoft Learn AI-901 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official AI-901 skills measured for Microsoft Azure AI Fundamentals and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official AI-901 study guide walkthrough and role expectations",
+      "Core fundamentals workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to AI-901 objectives",
+      "Implement core fundamentals scenarios across azure ai & foundry",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official AI-901 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "No prior certification is required; basic digital or IT awareness is enough to get started.",
+      "Useful for students, freshers, and teams building structured Microsoft platform familiarity."
+    ],
+    "tools": [
+      "Azure AI Foundry",
+      "Azure OpenAI",
+      "Azure AI Search",
+      "Prompt Flow",
+      "Azure AI Services"
+    ],
+    "learningModes": [
+      "Weekend foundation batch",
+      "Corporate awareness session",
+      "College-to-career bridge program"
+    ]
+  },
+  {
+    "slug": "azure-administrator-az104",
+    "title": "Microsoft Azure Administrator",
+    "examCode": "AZ-104",
+    "category": "Azure Infrastructure",
+    "subcategory": "Administration",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Cloud administrators, platform engineers, infrastructure teams, and architects responsible for Azure delivery.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Administrator",
+    "certifications": [
+      "AZ-104 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-104/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "isFeatured": true,
+    "summary": "Build professional capability in Microsoft Azure Administrator with official Microsoft Learn AZ-104 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official AZ-104 skills measured for Microsoft Azure Administrator and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official AZ-104 study guide walkthrough and role expectations",
+      "Core administration workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to AZ-104 objectives",
+      "Implement core administration scenarios across azure infrastructure",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official AZ-104 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Azure Portal",
+      "Azure CLI",
+      "Bicep",
+      "Azure Monitor",
+      "Microsoft Entra ID"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "planning-and-administering-azure-for-sap-workloads-az-120",
+    "title": "Planning and Administering Azure for SAP Workloads",
+    "examCode": "AZ-120",
+    "category": "Azure Infrastructure",
+    "subcategory": "SAP on Azure",
+    "price": 40000,
+    "rating": 4.9,
+    "audience": "Cloud administrators, platform engineers, infrastructure teams, and architects responsible for Azure delivery.",
+    "duration": "5 days",
+    "format": "Architect-led cohort, hands-on labs, and private enterprise delivery",
+    "level": "Advanced",
+    "role": "SAP on Azure Specialist",
+    "certifications": [
+      "AZ-120 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-120/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-120",
+    "isFeatured": false,
+    "summary": "Build professional capability in Planning and Administering Azure for SAP Workloads with official Microsoft Learn AZ-120 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official AZ-120 skills measured for Planning and Administering Azure for SAP Workloads and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official AZ-120 study guide walkthrough and role expectations",
+      "Core sap on azure workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to AZ-120 objectives",
+      "Implement core sap on azure scenarios across azure infrastructure",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official AZ-120 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Prior hands-on delivery experience in the related Microsoft stack is strongly recommended.",
+      "Best suited for architects, leads, consultants, or specialist engineers handling production scenarios."
+    ],
+    "tools": [
+      "Azure Portal",
+      "Azure CLI",
+      "Bicep",
+      "Azure Monitor",
+      "Microsoft Entra ID"
+    ],
+    "learningModes": [
+      "Architect-led bootcamp",
+      "Private enterprise immersion",
+      "Fast-track expert cohort"
+    ]
+  },
+  {
+    "slug": "configuring-and-operating-microsoft-azure-virtual-desktop-az-140",
+    "title": "Configuring and Operating Microsoft Azure Virtual Desktop",
+    "examCode": "AZ-140",
+    "category": "Azure Infrastructure",
+    "subcategory": "Virtual Desktop",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Cloud administrators, platform engineers, infrastructure teams, and architects responsible for Azure delivery.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Virtual Desktop Engineer",
+    "certifications": [
+      "AZ-140 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-140/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-140",
+    "isFeatured": false,
+    "summary": "Build professional capability in Configuring and Operating Microsoft Azure Virtual Desktop with official Microsoft Learn AZ-140 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official AZ-140 skills measured for Configuring and Operating Microsoft Azure Virtual Desktop and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official AZ-140 study guide walkthrough and role expectations",
+      "Core virtual desktop workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to AZ-140 objectives",
+      "Implement core virtual desktop scenarios across azure infrastructure",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official AZ-140 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Azure Portal",
+      "Azure CLI",
+      "Bicep",
+      "Azure Monitor",
+      "Microsoft Entra ID"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "azure-developer-az204",
+    "title": "Developing Solutions for Microsoft Azure",
+    "examCode": "AZ-204",
+    "category": "Azure Infrastructure",
+    "subcategory": "Development",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Cloud administrators, platform engineers, infrastructure teams, and architects responsible for Azure delivery.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Developer",
+    "certifications": [
+      "AZ-204 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-204/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-204",
+    "isFeatured": false,
+    "statusNote": "Microsoft Learn notes that AZ-204 retires on July 31, 2026.",
+    "summary": "Build professional capability in Developing Solutions for Microsoft Azure with official Microsoft Learn AZ-204 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official AZ-204 skills measured for Developing Solutions for Microsoft Azure and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official AZ-204 study guide walkthrough and role expectations",
+      "Core development workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to AZ-204 objectives",
+      "Implement core development scenarios across azure infrastructure",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official AZ-204 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Azure Portal",
+      "Azure CLI",
+      "Bicep",
+      "Azure Monitor",
+      "Microsoft Entra ID"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "azure-solutions-architect-az305",
+    "title": "Designing Microsoft Azure Infrastructure Solutions",
+    "examCode": "AZ-305",
+    "category": "Azure Infrastructure",
+    "subcategory": "Professional Track",
+    "price": 40000,
+    "rating": 4.9,
+    "audience": "Cloud administrators, platform engineers, infrastructure teams, and architects responsible for Azure delivery.",
+    "duration": "5 days",
+    "format": "Architect-led cohort, hands-on labs, and private enterprise delivery",
+    "level": "Advanced",
+    "role": "AZ Credential Track",
+    "certifications": [
+      "AZ-305 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-305/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-305",
+    "isFeatured": true,
+    "summary": "Build professional capability in Designing Microsoft Azure Infrastructure Solutions with official Microsoft Learn AZ-305 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official AZ-305 skills measured for Designing Microsoft Azure Infrastructure Solutions and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official AZ-305 study guide walkthrough and role expectations",
+      "Core professional track workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to AZ-305 objectives",
+      "Implement core professional track scenarios across azure infrastructure",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official AZ-305 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Prior hands-on delivery experience in the related Microsoft stack is strongly recommended.",
+      "Best suited for architects, leads, consultants, or specialist engineers handling production scenarios."
+    ],
+    "tools": [
+      "Azure Portal",
+      "Azure CLI",
+      "Bicep",
+      "Azure Monitor",
+      "Microsoft Entra ID"
+    ],
+    "learningModes": [
+      "Architect-led bootcamp",
+      "Private enterprise immersion",
+      "Fast-track expert cohort"
+    ]
+  },
+  {
+    "slug": "devops-engineer-az400",
+    "title": "Designing and Implementing Microsoft DevOps Solutions",
+    "examCode": "AZ-400",
+    "category": "Azure Security & DevOps",
+    "subcategory": "Professional Track",
+    "price": 40000,
+    "rating": 4.9,
+    "audience": "Cloud administrators, platform engineers, infrastructure teams, and architects responsible for Azure delivery.",
+    "duration": "5 days",
+    "format": "Lab-first cohort, private security workshop, and enterprise capability program",
+    "level": "Advanced",
+    "role": "DevOps Engineer",
+    "certifications": [
+      "AZ-400 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-400/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-400",
+    "isFeatured": false,
+    "summary": "Build professional capability in Designing and Implementing Microsoft DevOps Solutions with official Microsoft Learn AZ-400 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official AZ-400 skills measured for Designing and Implementing Microsoft DevOps Solutions and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official AZ-400 study guide walkthrough and role expectations",
+      "Core professional track workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to AZ-400 objectives",
+      "Implement core professional track scenarios across azure security & devops",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official AZ-400 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Prior hands-on delivery experience in the related Microsoft stack is strongly recommended.",
+      "Best suited for architects, leads, consultants, or specialist engineers handling production scenarios."
+    ],
+    "tools": [
+      "Azure Portal",
+      "Azure CLI",
+      "Bicep",
+      "Azure Monitor",
+      "Microsoft Entra ID"
+    ],
+    "learningModes": [
+      "Architect-led bootcamp",
+      "Private enterprise immersion",
+      "Fast-track expert cohort"
+    ]
+  },
+  {
+    "slug": "azure-security-technologies-az500",
+    "title": "Microsoft Azure Security Technologies",
+    "examCode": "AZ-500",
+    "category": "Azure Security & DevOps",
+    "subcategory": "Security",
+    "price": 40000,
+    "rating": 4.9,
+    "audience": "Cloud administrators, platform engineers, infrastructure teams, and architects responsible for Azure delivery.",
+    "duration": "5 days",
+    "format": "Lab-first cohort, private security workshop, and enterprise capability program",
+    "level": "Advanced",
+    "role": "Security Engineer",
+    "certifications": [
+      "AZ-500 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-500/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-500",
+    "isFeatured": true,
+    "statusNote": "Microsoft Learn notes that AZ-500 retires on August 31, 2026.",
+    "summary": "Build professional capability in Microsoft Azure Security Technologies with official Microsoft Learn AZ-500 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official AZ-500 skills measured for Microsoft Azure Security Technologies and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official AZ-500 study guide walkthrough and role expectations",
+      "Core security workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to AZ-500 objectives",
+      "Implement core security scenarios across azure security & devops",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official AZ-500 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Prior hands-on delivery experience in the related Microsoft stack is strongly recommended.",
+      "Best suited for architects, leads, consultants, or specialist engineers handling production scenarios."
+    ],
+    "tools": [
+      "Azure Portal",
+      "Azure CLI",
+      "Bicep",
+      "Azure Monitor",
+      "Microsoft Entra ID"
+    ],
+    "learningModes": [
+      "Architect-led bootcamp",
+      "Private enterprise immersion",
+      "Fast-track expert cohort"
+    ]
+  },
+  {
+    "slug": "azure-network-engineer-az700",
+    "title": "Designing and Implementing Microsoft Azure Networking Solutions",
+    "examCode": "AZ-700",
+    "category": "Azure Infrastructure",
+    "subcategory": "Professional Track",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Cloud administrators, platform engineers, infrastructure teams, and architects responsible for Azure delivery.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Network Engineer",
+    "certifications": [
+      "AZ-700 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-700/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-700",
+    "isFeatured": true,
+    "summary": "Build professional capability in Designing and Implementing Microsoft Azure Networking Solutions with official Microsoft Learn AZ-700 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official AZ-700 skills measured for Designing and Implementing Microsoft Azure Networking Solutions and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official AZ-700 study guide walkthrough and role expectations",
+      "Core professional track workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to AZ-700 objectives",
+      "Implement core professional track scenarios across azure infrastructure",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official AZ-700 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Azure Portal",
+      "Azure CLI",
+      "Bicep",
+      "Azure Monitor",
+      "Microsoft Entra ID"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "administering-windows-server-hybrid-core-infrastructure-az-800",
+    "title": "Administering Windows Server Hybrid Core Infrastructure",
+    "examCode": "AZ-800",
+    "category": "Azure Infrastructure & Hybrid",
+    "subcategory": "Administration",
+    "price": 40000,
+    "rating": 4.9,
+    "audience": "Cloud administrators, platform engineers, infrastructure teams, and architects responsible for Azure delivery.",
+    "duration": "5 days",
+    "format": "Architect-led cohort, hands-on labs, and private enterprise delivery",
+    "level": "Advanced",
+    "role": "Hybrid Administrator",
+    "certifications": [
+      "AZ-800 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-800/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-800",
+    "isFeatured": false,
+    "statusNote": "Microsoft Learn notes that AZ-800 retires on September 30, 2026.",
+    "summary": "Build professional capability in Administering Windows Server Hybrid Core Infrastructure with official Microsoft Learn AZ-800 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official AZ-800 skills measured for Administering Windows Server Hybrid Core Infrastructure and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official AZ-800 study guide walkthrough and role expectations",
+      "Core administration workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to AZ-800 objectives",
+      "Implement core administration scenarios across azure infrastructure & hybrid",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official AZ-800 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Prior hands-on delivery experience in the related Microsoft stack is strongly recommended.",
+      "Best suited for architects, leads, consultants, or specialist engineers handling production scenarios."
+    ],
+    "tools": [
+      "Azure Portal",
+      "Azure CLI",
+      "Bicep",
+      "Azure Monitor",
+      "Microsoft Entra ID"
+    ],
+    "learningModes": [
+      "Architect-led bootcamp",
+      "Private enterprise immersion",
+      "Fast-track expert cohort"
+    ]
+  },
+  {
+    "slug": "configuring-windows-server-hybrid-advanced-services-az-801",
+    "title": "Configuring Windows Server Hybrid Advanced Services",
+    "examCode": "AZ-801",
+    "category": "Azure Infrastructure & Hybrid",
+    "subcategory": "Professional Track",
+    "price": 40000,
+    "rating": 4.9,
+    "audience": "Cloud administrators, platform engineers, infrastructure teams, and architects responsible for Azure delivery.",
+    "duration": "5 days",
+    "format": "Architect-led cohort, hands-on labs, and private enterprise delivery",
+    "level": "Advanced",
+    "role": "Hybrid Specialist",
+    "certifications": [
+      "AZ-801 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-801/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-801",
+    "isFeatured": false,
+    "statusNote": "Microsoft Learn notes that AZ-801 retires on September 30, 2026.",
+    "summary": "Build professional capability in Configuring Windows Server Hybrid Advanced Services with official Microsoft Learn AZ-801 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official AZ-801 skills measured for Configuring Windows Server Hybrid Advanced Services and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official AZ-801 study guide walkthrough and role expectations",
+      "Core professional track workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to AZ-801 objectives",
+      "Implement core professional track scenarios across azure infrastructure & hybrid",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official AZ-801 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Prior hands-on delivery experience in the related Microsoft stack is strongly recommended.",
+      "Best suited for architects, leads, consultants, or specialist engineers handling production scenarios."
+    ],
+    "tools": [
+      "Azure Portal",
+      "Azure CLI",
+      "Bicep",
+      "Azure Monitor",
+      "Microsoft Entra ID"
+    ],
+    "learningModes": [
+      "Architect-led bootcamp",
+      "Private enterprise immersion",
+      "Fast-track expert cohort"
+    ]
+  },
+  {
+    "slug": "azure-fundamentals-az900",
+    "title": "Microsoft Azure Fundamentals",
+    "examCode": "AZ-900",
+    "category": "Azure Infrastructure",
+    "subcategory": "Fundamentals",
+    "price": 25000,
+    "rating": 4.7,
+    "audience": "Cloud administrators, platform engineers, infrastructure teams, and architects responsible for Azure delivery.",
+    "duration": "2 days",
+    "format": "Foundation workshop, live online batch, and corporate starter program",
+    "level": "Beginner",
+    "role": "Fundamentals",
+    "certifications": [
+      "AZ-900 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/az-900/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+    "isFeatured": false,
+    "summary": "Build professional capability in Microsoft Azure Fundamentals with official Microsoft Learn AZ-900 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official AZ-900 skills measured for Microsoft Azure Fundamentals and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official AZ-900 study guide walkthrough and role expectations",
+      "Core fundamentals workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to AZ-900 objectives",
+      "Implement core fundamentals scenarios across azure infrastructure",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official AZ-900 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "No prior certification is required; basic digital or IT awareness is enough to get started.",
+      "Useful for students, freshers, and teams building structured Microsoft platform familiarity."
+    ],
+    "tools": [
+      "Azure Portal",
+      "Azure CLI",
+      "Bicep",
+      "Azure Monitor",
+      "Microsoft Entra ID"
+    ],
+    "learningModes": [
+      "Weekend foundation batch",
+      "Corporate awareness session",
+      "College-to-career bridge program"
+    ]
+  },
+  {
+    "slug": "designing-and-implementing-a-data-science-solution-on-azure-dp-100",
+    "title": "Designing and Implementing a Data Science Solution on Azure",
+    "examCode": "DP-100",
+    "category": "Data, Fabric & Databases",
+    "subcategory": "Data Science",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Data engineers, analytics teams, platform developers, and database professionals building modern Microsoft data estates.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Data Scientist",
+    "certifications": [
+      "DP-100 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/dp-100/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-100",
+    "isFeatured": false,
+    "statusNote": "Microsoft Learn notes that DP-100 retires on June 1, 2026.",
+    "summary": "Build professional capability in Designing and Implementing a Data Science Solution on Azure with official Microsoft Learn DP-100 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official DP-100 skills measured for Designing and Implementing a Data Science Solution on Azure and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official DP-100 study guide walkthrough and role expectations",
+      "Core data science workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to DP-100 objectives",
+      "Implement core data science scenarios across data, fabric & databases",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official DP-100 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Microsoft Fabric",
+      "Azure Data Factory",
+      "Azure SQL",
+      "Azure Cosmos DB",
+      "Azure Databricks"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "azure-data-engineering-dp203",
+    "title": "Data Engineering on Microsoft Azure",
+    "examCode": "DP-203",
+    "category": "Data, Fabric & Databases",
+    "subcategory": "Data Engineering",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Data engineers, analytics teams, platform developers, and database professionals building modern Microsoft data estates.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Data Engineer",
+    "certifications": [
+      "DP-203 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/dp-203/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-203",
+    "isFeatured": false,
+    "statusNote": "Microsoft Learn notes that DP-203 was retired on March 31, 2025.",
+    "summary": "Build professional capability in Data Engineering on Microsoft Azure with official Microsoft Learn DP-203 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official DP-203 skills measured for Data Engineering on Microsoft Azure and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official DP-203 study guide walkthrough and role expectations",
+      "Core data engineering workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to DP-203 objectives",
+      "Implement core data engineering scenarios across data, fabric & databases",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official DP-203 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Microsoft Fabric",
+      "Azure Data Factory",
+      "Azure SQL",
+      "Azure Cosmos DB",
+      "Azure Databricks"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "administering-microsoft-azure-sql-solutions-dp-300",
+    "title": "Administering Microsoft Azure SQL Solutions",
+    "examCode": "DP-300",
+    "category": "Data, Fabric & Databases",
+    "subcategory": "Database Administration",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Data engineers, analytics teams, platform developers, and database professionals building modern Microsoft data estates.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "SQL Administrator",
+    "certifications": [
+      "DP-300 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/dp-300/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-300",
+    "isFeatured": false,
+    "summary": "Build professional capability in Administering Microsoft Azure SQL Solutions with official Microsoft Learn DP-300 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official DP-300 skills measured for Administering Microsoft Azure SQL Solutions and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official DP-300 study guide walkthrough and role expectations",
+      "Core database administration workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to DP-300 objectives",
+      "Implement core database administration scenarios across data, fabric & databases",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official DP-300 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Microsoft Fabric",
+      "Azure Data Factory",
+      "Azure SQL",
+      "Azure Cosmos DB",
+      "Azure Databricks"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "designing-and-implementing-cloud-native-applications-using-microsoft-azure-cosmos-db-dp-420",
+    "title": "Designing and Implementing Cloud-Native Applications Using Microsoft Azure Cosmos DB",
+    "examCode": "DP-420",
+    "category": "Data, Fabric & Databases",
+    "subcategory": "Cloud-Native Development",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Data engineers, analytics teams, platform developers, and database professionals building modern Microsoft data estates.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Cosmos DB Developer",
+    "certifications": [
+      "DP-420 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/dp-420/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-420",
+    "isFeatured": false,
+    "summary": "Build professional capability in Designing and Implementing Cloud-Native Applications Using Microsoft Azure Cosmos DB with official Microsoft Learn DP-420 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official DP-420 skills measured for Designing and Implementing Cloud-Native Applications Using Microsoft Azure Cosmos DB and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official DP-420 study guide walkthrough and role expectations",
+      "Core cloud-native development workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to DP-420 objectives",
+      "Implement core cloud-native development scenarios across data, fabric & databases",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official DP-420 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Microsoft Fabric",
+      "Azure Data Factory",
+      "Azure SQL",
+      "Azure Cosmos DB",
+      "Azure Databricks"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "fabric-analytics-engineer-dp600",
+    "title": "Implementing Analytics Solutions Using Microsoft Fabric",
+    "examCode": "DP-600",
+    "category": "Data, Fabric & Databases",
+    "subcategory": "Analytics",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Data engineers, analytics teams, platform developers, and database professionals building modern Microsoft data estates.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Analytics Engineer",
+    "certifications": [
+      "DP-600 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/dp-600/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-600",
+    "isFeatured": true,
+    "summary": "Build professional capability in Implementing Analytics Solutions Using Microsoft Fabric with official Microsoft Learn DP-600 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official DP-600 skills measured for Implementing Analytics Solutions Using Microsoft Fabric and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official DP-600 study guide walkthrough and role expectations",
+      "Core analytics workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to DP-600 objectives",
+      "Implement core analytics scenarios across data, fabric & databases",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official DP-600 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Microsoft Fabric",
+      "Azure Data Factory",
+      "Azure SQL",
+      "Azure Cosmos DB",
+      "Azure Databricks"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "implementing-data-engineering-solutions-using-microsoft-fabric-dp-700",
+    "title": "Implementing Data Engineering Solutions Using Microsoft Fabric",
+    "examCode": "DP-700",
+    "category": "Data, Fabric & Databases",
+    "subcategory": "Data Engineering",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Data engineers, analytics teams, platform developers, and database professionals building modern Microsoft data estates.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Data Engineer",
+    "certifications": [
+      "DP-700 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/dp-700/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-700",
+    "isFeatured": true,
+    "summary": "Build professional capability in Implementing Data Engineering Solutions Using Microsoft Fabric with official Microsoft Learn DP-700 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official DP-700 skills measured for Implementing Data Engineering Solutions Using Microsoft Fabric and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official DP-700 study guide walkthrough and role expectations",
+      "Core data engineering workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to DP-700 objectives",
+      "Implement core data engineering scenarios across data, fabric & databases",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official DP-700 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Microsoft Fabric",
+      "Azure Data Factory",
+      "Azure SQL",
+      "Azure Cosmos DB",
+      "Azure Databricks"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "implementing-data-engineering-solutions-using-azure-databricks-dp-750",
+    "title": "Implementing Data Engineering Solutions Using Azure Databricks",
+    "examCode": "DP-750",
+    "category": "Data, Fabric & Databases",
+    "subcategory": "Data Engineering",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Data engineers, analytics teams, platform developers, and database professionals building modern Microsoft data estates.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Data Engineer",
+    "certifications": [
+      "DP-750 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/dp-750/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-750",
+    "isFeatured": false,
+    "summary": "Build professional capability in Implementing Data Engineering Solutions Using Azure Databricks with official Microsoft Learn DP-750 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official DP-750 skills measured for Implementing Data Engineering Solutions Using Azure Databricks and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official DP-750 study guide walkthrough and role expectations",
+      "Core data engineering workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to DP-750 objectives",
+      "Implement core data engineering scenarios across data, fabric & databases",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official DP-750 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Microsoft Fabric",
+      "Azure Data Factory",
+      "Azure SQL",
+      "Azure Cosmos DB",
+      "Azure Databricks"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "developing-ai-enabled-database-solutions-dp-800",
+    "title": "Developing AI-Enabled Database Solutions",
+    "examCode": "DP-800",
+    "category": "Data, Fabric & Databases",
+    "subcategory": "Development",
+    "price": 40000,
+    "rating": 4.9,
+    "audience": "Data engineers, analytics teams, platform developers, and database professionals building modern Microsoft data estates.",
+    "duration": "5 days",
+    "format": "Architect-led cohort, hands-on labs, and private enterprise delivery",
+    "level": "Advanced",
+    "role": "Developer",
+    "certifications": [
+      "DP-800 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/dp-800/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-800",
+    "isFeatured": false,
+    "summary": "Build professional capability in Developing AI-Enabled Database Solutions with official Microsoft Learn DP-800 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official DP-800 skills measured for Developing AI-Enabled Database Solutions and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official DP-800 study guide walkthrough and role expectations",
+      "Core development workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to DP-800 objectives",
+      "Implement core development scenarios across data, fabric & databases",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official DP-800 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Prior hands-on delivery experience in the related Microsoft stack is strongly recommended.",
+      "Best suited for architects, leads, consultants, or specialist engineers handling production scenarios."
+    ],
+    "tools": [
+      "Microsoft Fabric",
+      "Azure Data Factory",
+      "Azure SQL",
+      "Azure Cosmos DB",
+      "Azure Databricks"
+    ],
+    "learningModes": [
+      "Architect-led bootcamp",
+      "Private enterprise immersion",
+      "Fast-track expert cohort"
+    ]
+  },
+  {
+    "slug": "azure-data-fundamentals-dp900",
+    "title": "Microsoft Azure Data Fundamentals",
+    "examCode": "DP-900",
+    "category": "Data, Fabric & Databases",
+    "subcategory": "Fundamentals",
+    "price": 25000,
+    "rating": 4.7,
+    "audience": "Data engineers, analytics teams, platform developers, and database professionals building modern Microsoft data estates.",
+    "duration": "2 days",
+    "format": "Foundation workshop, live online batch, and corporate starter program",
+    "level": "Beginner",
+    "role": "Fundamentals",
+    "certifications": [
+      "DP-900 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/dp-900/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-900",
+    "isFeatured": false,
+    "summary": "Build professional capability in Microsoft Azure Data Fundamentals with official Microsoft Learn DP-900 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official DP-900 skills measured for Microsoft Azure Data Fundamentals and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official DP-900 study guide walkthrough and role expectations",
+      "Core fundamentals workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to DP-900 objectives",
+      "Implement core fundamentals scenarios across data, fabric & databases",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official DP-900 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "No prior certification is required; basic digital or IT awareness is enough to get started.",
+      "Useful for students, freshers, and teams building structured Microsoft platform familiarity."
+    ],
+    "tools": [
+      "Microsoft Fabric",
+      "Azure Data Factory",
+      "Azure SQL",
+      "Azure Cosmos DB",
+      "Azure Databricks"
+    ],
+    "learningModes": [
+      "Weekend foundation batch",
+      "Corporate awareness session",
+      "College-to-career bridge program"
+    ]
+  },
+  {
+    "slug": "github-enterprise-administrator-gh-100",
+    "title": "GitHub Enterprise Administrator",
+    "examCode": "GH-100",
+    "category": "GitHub, DevOps & Automation",
+    "subcategory": "Administration",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Developers, DevOps teams, platform engineers, and security practitioners standardizing GitHub workflows.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Administrator",
+    "certifications": [
+      "GH-100 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/gh-100/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-100",
+    "isFeatured": false,
+    "summary": "Build professional capability in GitHub Enterprise Administrator with official Microsoft Learn GH-100 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official GH-100 skills measured for GitHub Enterprise Administrator and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official GH-100 study guide walkthrough and role expectations",
+      "Core administration workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to GH-100 objectives",
+      "Implement core administration scenarios across github, devops & automation",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official GH-100 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "GitHub Enterprise",
+      "GitHub Actions",
+      "GitHub Copilot",
+      "GitHub Advanced Security",
+      "Codespaces"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "github-actions-gh-200",
+    "title": "GitHub Actions",
+    "examCode": "GH-200",
+    "category": "GitHub, DevOps & Automation",
+    "subcategory": "Automation",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Developers, DevOps teams, platform engineers, and security practitioners standardizing GitHub workflows.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "DevOps Engineer",
+    "certifications": [
+      "GH-200 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/gh-200/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-200",
+    "isFeatured": false,
+    "summary": "Build professional capability in GitHub Actions with official Microsoft Learn GH-200 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official GH-200 skills measured for GitHub Actions and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official GH-200 study guide walkthrough and role expectations",
+      "Core automation workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to GH-200 objectives",
+      "Implement core automation scenarios across github, devops & automation",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official GH-200 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "GitHub Enterprise",
+      "GitHub Actions",
+      "GitHub Copilot",
+      "GitHub Advanced Security",
+      "Codespaces"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "github-copilot-gh-300",
+    "title": "GitHub Copilot",
+    "examCode": "GH-300",
+    "category": "GitHub, DevOps & Automation",
+    "subcategory": "AI Assisted Development",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Developers, DevOps teams, platform engineers, and security practitioners standardizing GitHub workflows.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Copilot Practitioner",
+    "certifications": [
+      "GH-300 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/gh-300/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-300",
+    "isFeatured": true,
+    "summary": "Build professional capability in GitHub Copilot with official Microsoft Learn GH-300 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official GH-300 skills measured for GitHub Copilot and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official GH-300 study guide walkthrough and role expectations",
+      "Core ai assisted development workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to GH-300 objectives",
+      "Implement core ai assisted development scenarios across github, devops & automation",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official GH-300 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "GitHub Enterprise",
+      "GitHub Actions",
+      "GitHub Copilot",
+      "GitHub Advanced Security",
+      "Codespaces"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "github-advanced-security-gh-500",
+    "title": "GitHub Advanced Security",
+    "examCode": "GH-500",
+    "category": "GitHub, DevOps & Security",
+    "subcategory": "Security",
+    "price": 40000,
+    "rating": 4.9,
+    "audience": "Developers, DevOps teams, platform engineers, and security practitioners standardizing GitHub workflows.",
+    "duration": "5 days",
+    "format": "Lab-first cohort, private security workshop, and enterprise capability program",
+    "level": "Advanced",
+    "role": "Security Engineer",
+    "certifications": [
+      "GH-500 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/gh-500/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-500",
+    "isFeatured": false,
+    "summary": "Build professional capability in GitHub Advanced Security with official Microsoft Learn GH-500 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official GH-500 skills measured for GitHub Advanced Security and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official GH-500 study guide walkthrough and role expectations",
+      "Core security workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to GH-500 objectives",
+      "Implement core security scenarios across github, devops & security",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official GH-500 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Prior hands-on delivery experience in the related Microsoft stack is strongly recommended.",
+      "Best suited for architects, leads, consultants, or specialist engineers handling production scenarios."
+    ],
+    "tools": [
+      "GitHub Enterprise",
+      "GitHub Actions",
+      "GitHub Copilot",
+      "GitHub Advanced Security",
+      "Codespaces"
+    ],
+    "learningModes": [
+      "Architect-led bootcamp",
+      "Private enterprise immersion",
+      "Fast-track expert cohort"
+    ]
+  },
+  {
+    "slug": "github-foundations-gh-900",
+    "title": "GitHub Foundations",
+    "examCode": "GH-900",
+    "category": "GitHub, DevOps & Automation",
+    "subcategory": "Fundamentals",
+    "price": 25000,
+    "rating": 4.7,
+    "audience": "Developers, DevOps teams, platform engineers, and security practitioners standardizing GitHub workflows.",
+    "duration": "2 days",
+    "format": "Foundation workshop, live online batch, and corporate starter program",
+    "level": "Beginner",
+    "role": "Fundamentals",
+    "certifications": [
+      "GH-900 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/gh-900/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900",
+    "isFeatured": false,
+    "summary": "Build professional capability in GitHub Foundations with official Microsoft Learn GH-900 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official GH-900 skills measured for GitHub Foundations and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official GH-900 study guide walkthrough and role expectations",
+      "Core fundamentals workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to GH-900 objectives",
+      "Implement core fundamentals scenarios across github, devops & automation",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official GH-900 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "No prior certification is required; basic digital or IT awareness is enough to get started.",
+      "Useful for students, freshers, and teams building structured Microsoft platform familiarity."
+    ],
+    "tools": [
+      "GitHub Enterprise",
+      "GitHub Actions",
+      "GitHub Copilot",
+      "GitHub Advanced Security",
+      "Codespaces"
+    ],
+    "learningModes": [
+      "Weekend foundation batch",
+      "Corporate awareness session",
+      "College-to-career bridge program"
+    ]
+  },
+  {
+    "slug": "microsoft-dynamics-365-sales-functional-consultant-mb-210",
+    "title": "Microsoft Dynamics 365 Sales Functional Consultant",
+    "examCode": "MB-210",
+    "category": "Dynamics 365 & Business Applications",
+    "subcategory": "Sales",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Dynamics 365 consultants, business analysts, implementation partners, and delivery teams driving business applications.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Functional Consultant",
+    "certifications": [
+      "MB-210 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-210/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-210",
+    "isFeatured": false,
+    "statusNote": "Microsoft Learn notes that MB-210 retired on November 30, 2024.",
+    "summary": "Build professional capability in Microsoft Dynamics 365 Sales Functional Consultant with official Microsoft Learn MB-210 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official MB-210 skills measured for Microsoft Dynamics 365 Sales Functional Consultant and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official MB-210 study guide walkthrough and role expectations",
+      "Core sales workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to MB-210 objectives",
+      "Implement core sales scenarios across dynamics 365 & business applications",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official MB-210 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Dynamics 365",
+      "Dataverse",
+      "Power Platform",
+      "Lifecycle Services",
+      "Power BI"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "microsoft-dynamics-365-customer-insights-journeys-functional-consultant-mb-220",
+    "title": "Microsoft Dynamics 365 Customer Insights (Journeys) Functional Consultant",
+    "examCode": "MB-220",
+    "category": "Dynamics 365 & Business Applications",
+    "subcategory": "Customer Journeys",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Dynamics 365 consultants, business analysts, implementation partners, and delivery teams driving business applications.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Functional Consultant",
+    "certifications": [
+      "MB-220 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-220/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-220",
+    "isFeatured": false,
+    "statusNote": "Microsoft Learn notes that MB-220 retired on November 30, 2024.",
+    "summary": "Build professional capability in Microsoft Dynamics 365 Customer Insights (Journeys) Functional Consultant with official Microsoft Learn MB-220 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official MB-220 skills measured for Microsoft Dynamics 365 Customer Insights (Journeys) Functional Consultant and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official MB-220 study guide walkthrough and role expectations",
+      "Core customer journeys workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to MB-220 objectives",
+      "Implement core customer journeys scenarios across dynamics 365 & business applications",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official MB-220 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Dynamics 365",
+      "Dataverse",
+      "Power Platform",
+      "Lifecycle Services",
+      "Power BI"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "microsoft-dynamics-365-customer-service-functional-consultant-mb-230",
+    "title": "Microsoft Dynamics 365 Customer Service Functional Consultant",
+    "examCode": "MB-230",
+    "category": "Dynamics 365 & Business Applications",
+    "subcategory": "Customer Service",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Dynamics 365 consultants, business analysts, implementation partners, and delivery teams driving business applications.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Functional Consultant",
+    "certifications": [
+      "MB-230 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-230/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-230",
+    "isFeatured": false,
+    "summary": "Build professional capability in Microsoft Dynamics 365 Customer Service Functional Consultant with official Microsoft Learn MB-230 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official MB-230 skills measured for Microsoft Dynamics 365 Customer Service Functional Consultant and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official MB-230 study guide walkthrough and role expectations",
+      "Core customer service workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to MB-230 objectives",
+      "Implement core customer service scenarios across dynamics 365 & business applications",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official MB-230 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Dynamics 365",
+      "Dataverse",
+      "Power Platform",
+      "Lifecycle Services",
+      "Power BI"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "microsoft-dynamics-365-field-service-functional-consultant-mb-240",
+    "title": "Microsoft Dynamics 365 Field Service Functional Consultant",
+    "examCode": "MB-240",
+    "category": "Dynamics 365 & Business Applications",
+    "subcategory": "Field Service",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Dynamics 365 consultants, business analysts, implementation partners, and delivery teams driving business applications.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Functional Consultant",
+    "certifications": [
+      "MB-240 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-240/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-240",
+    "isFeatured": false,
+    "statusNote": "Microsoft Learn notes that MB-240 retires on June 30, 2026.",
+    "summary": "Build professional capability in Microsoft Dynamics 365 Field Service Functional Consultant with official Microsoft Learn MB-240 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official MB-240 skills measured for Microsoft Dynamics 365 Field Service Functional Consultant and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official MB-240 study guide walkthrough and role expectations",
+      "Core field service workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to MB-240 objectives",
+      "Implement core field service scenarios across dynamics 365 & business applications",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official MB-240 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Dynamics 365",
+      "Dataverse",
+      "Power Platform",
+      "Lifecycle Services",
+      "Power BI"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "microsoft-dynamics-365-customer-insights-data-specialist-mb-260",
+    "title": "Microsoft Dynamics 365 Customer Insights (Data) Specialist",
+    "examCode": "MB-260",
+    "category": "Dynamics 365 & Business Applications",
+    "subcategory": "Customer Data",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Dynamics 365 consultants, business analysts, implementation partners, and delivery teams driving business applications.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Specialist",
+    "certifications": [
+      "MB-260 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-260/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-260",
+    "isFeatured": false,
+    "statusNote": "Microsoft Learn notes that MB-260 retired on November 30, 2024.",
+    "summary": "Build professional capability in Microsoft Dynamics 365 Customer Insights (Data) Specialist with official Microsoft Learn MB-260 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official MB-260 skills measured for Microsoft Dynamics 365 Customer Insights (Data) Specialist and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official MB-260 study guide walkthrough and role expectations",
+      "Core customer data workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to MB-260 objectives",
+      "Implement core customer data scenarios across dynamics 365 & business applications",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official MB-260 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Dynamics 365",
+      "Dataverse",
+      "Power Platform",
+      "Lifecycle Services",
+      "Power BI"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "microsoft-dynamics-365-customer-experience-analyst-mb-280",
+    "title": "Microsoft Dynamics 365 Customer Experience Analyst",
+    "examCode": "MB-280",
+    "category": "Dynamics 365 & Business Applications",
+    "subcategory": "Customer Experience",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Dynamics 365 consultants, business analysts, implementation partners, and delivery teams driving business applications.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Analyst",
+    "certifications": [
+      "MB-280 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-280/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-280",
+    "isFeatured": false,
+    "statusNote": "Microsoft Learn notes that MB-280 retires on July 31, 2026.",
+    "summary": "Build professional capability in Microsoft Dynamics 365 Customer Experience Analyst with official Microsoft Learn MB-280 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official MB-280 skills measured for Microsoft Dynamics 365 Customer Experience Analyst and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official MB-280 study guide walkthrough and role expectations",
+      "Core customer experience workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to MB-280 objectives",
+      "Implement core customer experience scenarios across dynamics 365 & business applications",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official MB-280 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Dynamics 365",
+      "Dataverse",
+      "Power Platform",
+      "Lifecycle Services",
+      "Power BI"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "microsoft-dynamics-365-finance-functional-consultant-mb-310",
+    "title": "Microsoft Dynamics 365 Finance Functional Consultant",
+    "examCode": "MB-310",
+    "category": "Dynamics 365 & Business Applications",
+    "subcategory": "Finance",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Dynamics 365 consultants, business analysts, implementation partners, and delivery teams driving business applications.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Functional Consultant",
+    "certifications": [
+      "MB-310 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-310/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-310",
+    "isFeatured": false,
+    "summary": "Build professional capability in Microsoft Dynamics 365 Finance Functional Consultant with official Microsoft Learn MB-310 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official MB-310 skills measured for Microsoft Dynamics 365 Finance Functional Consultant and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official MB-310 study guide walkthrough and role expectations",
+      "Core finance workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to MB-310 objectives",
+      "Implement core finance scenarios across dynamics 365 & business applications",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official MB-310 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Dynamics 365",
+      "Dataverse",
+      "Power Platform",
+      "Lifecycle Services",
+      "Power BI"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "microsoft-dynamics-365-supply-chain-management-functional-consultant-mb-330",
+    "title": "Microsoft Dynamics 365 Supply Chain Management Functional Consultant",
+    "examCode": "MB-330",
+    "category": "Dynamics 365 & Business Applications",
+    "subcategory": "Supply Chain",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Dynamics 365 consultants, business analysts, implementation partners, and delivery teams driving business applications.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Functional Consultant",
+    "certifications": [
+      "MB-330 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-330/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-330",
+    "isFeatured": false,
+    "summary": "Build professional capability in Microsoft Dynamics 365 Supply Chain Management Functional Consultant with official Microsoft Learn MB-330 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official MB-330 skills measured for Microsoft Dynamics 365 Supply Chain Management Functional Consultant and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official MB-330 study guide walkthrough and role expectations",
+      "Core supply chain workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to MB-330 objectives",
+      "Implement core supply chain scenarios across dynamics 365 & business applications",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official MB-330 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Dynamics 365",
+      "Dataverse",
+      "Power Platform",
+      "Lifecycle Services",
+      "Power BI"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "microsoft-dynamics-365-supply-chain-management-functional-consultant-expert-mb-335",
+    "title": "Microsoft Dynamics 365 Supply Chain Management Functional Consultant Expert",
+    "examCode": "MB-335",
+    "category": "Dynamics 365 & Business Applications",
+    "subcategory": "Supply Chain",
+    "price": 40000,
+    "rating": 4.9,
+    "audience": "Dynamics 365 consultants, business analysts, implementation partners, and delivery teams driving business applications.",
+    "duration": "5 days",
+    "format": "Architect-led cohort, hands-on labs, and private enterprise delivery",
+    "level": "Advanced",
+    "role": "Functional Consultant",
+    "certifications": [
+      "MB-335 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-335/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-335",
+    "isFeatured": false,
+    "summary": "Build professional capability in Microsoft Dynamics 365 Supply Chain Management Functional Consultant Expert with official Microsoft Learn MB-335 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official MB-335 skills measured for Microsoft Dynamics 365 Supply Chain Management Functional Consultant Expert and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official MB-335 study guide walkthrough and role expectations",
+      "Core supply chain workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to MB-335 objectives",
+      "Implement core supply chain scenarios across dynamics 365 & business applications",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official MB-335 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Prior hands-on delivery experience in the related Microsoft stack is strongly recommended.",
+      "Best suited for architects, leads, consultants, or specialist engineers handling production scenarios."
+    ],
+    "tools": [
+      "Dynamics 365",
+      "Dataverse",
+      "Power Platform",
+      "Lifecycle Services",
+      "Power BI"
+    ],
+    "learningModes": [
+      "Architect-led bootcamp",
+      "Private enterprise immersion",
+      "Fast-track expert cohort"
+    ]
+  },
+  {
+    "slug": "microsoft-dynamics-365-finance-and-operations-apps-developer-mb-500",
+    "title": "Microsoft Dynamics 365: Finance and Operations Apps Developer",
+    "examCode": "MB-500",
+    "category": "Dynamics 365 & Business Applications",
+    "subcategory": "Finance",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Dynamics 365 consultants, business analysts, implementation partners, and delivery teams driving business applications.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Developer",
+    "certifications": [
+      "MB-500 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-500/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-500",
+    "isFeatured": false,
+    "summary": "Build professional capability in Microsoft Dynamics 365: Finance and Operations Apps Developer with official Microsoft Learn MB-500 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official MB-500 skills measured for Microsoft Dynamics 365: Finance and Operations Apps Developer and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official MB-500 study guide walkthrough and role expectations",
+      "Core finance workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to MB-500 objectives",
+      "Implement core finance scenarios across dynamics 365 & business applications",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official MB-500 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Dynamics 365",
+      "Dataverse",
+      "Power Platform",
+      "Lifecycle Services",
+      "Power BI"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "microsoft-dynamics-365-finance-and-operations-apps-solution-architect-mb-700",
+    "title": "Microsoft Dynamics 365: Finance and Operations Apps Solution Architect",
+    "examCode": "MB-700",
+    "category": "Dynamics 365 & Business Applications",
+    "subcategory": "Finance",
+    "price": 40000,
+    "rating": 4.9,
+    "audience": "Dynamics 365 consultants, business analysts, implementation partners, and delivery teams driving business applications.",
+    "duration": "5 days",
+    "format": "Architect-led cohort, hands-on labs, and private enterprise delivery",
+    "level": "Advanced",
+    "role": "Solutions Architect",
+    "certifications": [
+      "MB-700 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-700/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-700",
+    "isFeatured": true,
+    "statusNote": "Microsoft Learn notes that MB-700 retires on June 30, 2026.",
+    "summary": "Build professional capability in Microsoft Dynamics 365: Finance and Operations Apps Solution Architect with official Microsoft Learn MB-700 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official MB-700 skills measured for Microsoft Dynamics 365: Finance and Operations Apps Solution Architect and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official MB-700 study guide walkthrough and role expectations",
+      "Core finance workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to MB-700 objectives",
+      "Implement core finance scenarios across dynamics 365 & business applications",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official MB-700 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Prior hands-on delivery experience in the related Microsoft stack is strongly recommended.",
+      "Best suited for architects, leads, consultants, or specialist engineers handling production scenarios."
+    ],
+    "tools": [
+      "Dynamics 365",
+      "Dataverse",
+      "Power Platform",
+      "Lifecycle Services",
+      "Power BI"
+    ],
+    "learningModes": [
+      "Architect-led bootcamp",
+      "Private enterprise immersion",
+      "Fast-track expert cohort"
+    ]
+  },
+  {
+    "slug": "microsoft-dynamics-365-business-central-functional-consultant-mb-800",
+    "title": "Microsoft Dynamics 365 Business Central Functional Consultant",
+    "examCode": "MB-800",
+    "category": "Dynamics 365 & Business Applications",
+    "subcategory": "Business Central",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Dynamics 365 consultants, business analysts, implementation partners, and delivery teams driving business applications.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Functional Consultant",
+    "certifications": [
+      "MB-800 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-800/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-800",
+    "isFeatured": false,
+    "summary": "Build professional capability in Microsoft Dynamics 365 Business Central Functional Consultant with official Microsoft Learn MB-800 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official MB-800 skills measured for Microsoft Dynamics 365 Business Central Functional Consultant and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official MB-800 study guide walkthrough and role expectations",
+      "Core business central workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to MB-800 objectives",
+      "Implement core business central scenarios across dynamics 365 & business applications",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official MB-800 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Dynamics 365",
+      "Dataverse",
+      "Power Platform",
+      "Lifecycle Services",
+      "Power BI"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "microsoft-dynamics-365-business-central-developer-mb-820",
+    "title": "Microsoft Dynamics 365 Business Central Developer",
+    "examCode": "MB-820",
+    "category": "Dynamics 365 & Business Applications",
+    "subcategory": "Business Central",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Dynamics 365 consultants, business analysts, implementation partners, and delivery teams driving business applications.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Business Central Developer",
+    "certifications": [
+      "MB-820 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-820/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/mb-820",
+    "isFeatured": false,
+    "summary": "Build professional capability in Microsoft Dynamics 365 Business Central Developer with official Microsoft Learn MB-820 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official MB-820 skills measured for Microsoft Dynamics 365 Business Central Developer and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official MB-820 study guide walkthrough and role expectations",
+      "Core business central workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to MB-820 objectives",
+      "Implement core business central scenarios across dynamics 365 & business applications",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official MB-820 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Dynamics 365",
+      "Dataverse",
+      "Power Platform",
+      "Lifecycle Services",
+      "Power BI"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "endpoint-administrator-md-102",
+    "title": "Endpoint Administrator",
+    "examCode": "MD-102",
+    "category": "Endpoint & Device Management",
+    "subcategory": "Administration",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Endpoint administrators, workplace IT teams, and device-management specialists operating modern desktop estates.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Endpoint Administrator",
+    "certifications": [
+      "MD-102 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/md-102/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/md-102",
+    "isFeatured": false,
+    "summary": "Build professional capability in Endpoint Administrator with official Microsoft Learn MD-102 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official MD-102 skills measured for Endpoint Administrator and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official MD-102 study guide walkthrough and role expectations",
+      "Core administration workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to MD-102 objectives",
+      "Implement core administration scenarios across endpoint & device management",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official MD-102 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Microsoft Intune",
+      "Windows Autopilot",
+      "Microsoft Entra ID",
+      "Defender for Endpoint",
+      "Configuration Profiles"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "microsoft-365-administrator-ms102",
+    "title": "Microsoft 365 Administrator",
+    "examCode": "MS-102",
+    "category": "Modern Work & Collaboration",
+    "subcategory": "Administration",
+    "price": 40000,
+    "rating": 4.9,
+    "audience": "Microsoft 365 administrators, Teams engineers, collaboration teams, and workplace transformation practitioners.",
+    "duration": "5 days",
+    "format": "Architect-led cohort, hands-on labs, and private enterprise delivery",
+    "level": "Advanced",
+    "role": "Administrator",
+    "certifications": [
+      "MS-102 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ms-102/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-102",
+    "isFeatured": true,
+    "summary": "Build professional capability in Microsoft 365 Administrator with official Microsoft Learn MS-102 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official MS-102 skills measured for Microsoft 365 Administrator and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official MS-102 study guide walkthrough and role expectations",
+      "Core administration workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to MS-102 objectives",
+      "Implement core administration scenarios across modern work & collaboration",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official MS-102 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Prior hands-on delivery experience in the related Microsoft stack is strongly recommended.",
+      "Best suited for architects, leads, consultants, or specialist engineers handling production scenarios."
+    ],
+    "tools": [
+      "Microsoft 365 Admin Center",
+      "Microsoft Teams",
+      "Microsoft Entra ID",
+      "Microsoft Defender XDR",
+      "Microsoft Purview"
+    ],
+    "learningModes": [
+      "Architect-led bootcamp",
+      "Private enterprise immersion",
+      "Fast-track expert cohort"
+    ]
+  },
+  {
+    "slug": "managing-microsoft-teams-ms-700",
+    "title": "Managing Microsoft Teams",
+    "examCode": "MS-700",
+    "category": "Modern Work & Collaboration",
+    "subcategory": "Collaboration",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Microsoft 365 administrators, Teams engineers, collaboration teams, and workplace transformation practitioners.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Teams Administrator",
+    "certifications": [
+      "MS-700 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ms-700/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-700",
+    "isFeatured": false,
+    "summary": "Build professional capability in Managing Microsoft Teams with official Microsoft Learn MS-700 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official MS-700 skills measured for Managing Microsoft Teams and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official MS-700 study guide walkthrough and role expectations",
+      "Core collaboration workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to MS-700 objectives",
+      "Implement core collaboration scenarios across modern work & collaboration",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official MS-700 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Microsoft 365 Admin Center",
+      "Microsoft Teams",
+      "Microsoft Entra ID",
+      "Microsoft Defender XDR",
+      "Microsoft Purview"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "collaboration-communications-systems-engineer-ms-721",
+    "title": "Collaboration Communications Systems Engineer",
+    "examCode": "MS-721",
+    "category": "Modern Work & Collaboration",
+    "subcategory": "Engineering",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Microsoft 365 administrators, Teams engineers, collaboration teams, and workplace transformation practitioners.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Communications Engineer",
+    "certifications": [
+      "MS-721 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ms-721/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-721",
+    "isFeatured": false,
+    "summary": "Build professional capability in Collaboration Communications Systems Engineer with official Microsoft Learn MS-721 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official MS-721 skills measured for Collaboration Communications Systems Engineer and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official MS-721 study guide walkthrough and role expectations",
+      "Core engineering workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to MS-721 objectives",
+      "Implement core engineering scenarios across modern work & collaboration",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official MS-721 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Microsoft 365 Admin Center",
+      "Microsoft Teams",
+      "Microsoft Entra ID",
+      "Microsoft Defender XDR",
+      "Microsoft Purview"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "microsoft-365-fundamentals-ms900",
+    "title": "Microsoft 365 Fundamentals",
+    "examCode": "MS-900",
+    "category": "Modern Work & Collaboration",
+    "subcategory": "Fundamentals",
+    "price": 25000,
+    "rating": 4.7,
+    "audience": "Microsoft 365 administrators, Teams engineers, collaboration teams, and workplace transformation practitioners.",
+    "duration": "2 days",
+    "format": "Foundation workshop, live online batch, and corporate starter program",
+    "level": "Beginner",
+    "role": "Fundamentals",
+    "certifications": [
+      "MS-900 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ms-900/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-900",
+    "isFeatured": false,
+    "statusNote": "Microsoft Learn notes that MS-900 was retired on March 31, 2026.",
+    "summary": "Build professional capability in Microsoft 365 Fundamentals with official Microsoft Learn MS-900 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official MS-900 skills measured for Microsoft 365 Fundamentals and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official MS-900 study guide walkthrough and role expectations",
+      "Core fundamentals workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to MS-900 objectives",
+      "Implement core fundamentals scenarios across modern work & collaboration",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official MS-900 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "No prior certification is required; basic digital or IT awareness is enough to get started.",
+      "Useful for students, freshers, and teams building structured Microsoft platform familiarity."
+    ],
+    "tools": [
+      "Microsoft 365 Admin Center",
+      "Microsoft Teams",
+      "Microsoft Entra ID",
+      "Microsoft Defender XDR",
+      "Microsoft Purview"
+    ],
+    "learningModes": [
+      "Weekend foundation batch",
+      "Corporate awareness session",
+      "College-to-career bridge program"
+    ]
+  },
+  {
+    "slug": "microsoft-power-platform-functional-consultant-pl-200",
+    "title": "Microsoft Power Platform Functional Consultant",
+    "examCode": "PL-200",
+    "category": "Power Platform",
+    "subcategory": "Functional Consulting",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Power Platform makers, analysts, developers, consultants, and automation teams scaling low-code delivery.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Functional Consultant",
+    "certifications": [
+      "PL-200 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/pl-200/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-200",
+    "isFeatured": false,
+    "statusNote": "Microsoft Learn notes that PL-200 retires on August 31, 2026.",
+    "summary": "Build professional capability in Microsoft Power Platform Functional Consultant with official Microsoft Learn PL-200 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official PL-200 skills measured for Microsoft Power Platform Functional Consultant and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official PL-200 study guide walkthrough and role expectations",
+      "Core functional consulting workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to PL-200 objectives",
+      "Implement core functional consulting scenarios across power platform",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official PL-200 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Power Apps",
+      "Power Automate",
+      "Dataverse",
+      "Power BI",
+      "Copilot Studio"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "power-bi-data-analyst-pl300",
+    "title": "Microsoft Power BI Data Analyst",
+    "examCode": "PL-300",
+    "category": "Power Platform",
+    "subcategory": "Analytics",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Power Platform makers, analysts, developers, consultants, and automation teams scaling low-code delivery.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Data Analyst",
+    "certifications": [
+      "PL-300 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/pl-300/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-300",
+    "isFeatured": true,
+    "summary": "Build professional capability in Microsoft Power BI Data Analyst with official Microsoft Learn PL-300 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official PL-300 skills measured for Microsoft Power BI Data Analyst and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official PL-300 study guide walkthrough and role expectations",
+      "Core analytics workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to PL-300 objectives",
+      "Implement core analytics scenarios across power platform",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official PL-300 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Power Apps",
+      "Power Automate",
+      "Dataverse",
+      "Power BI",
+      "Copilot Studio"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "power-platform-developer-pl400",
+    "title": "Microsoft Power Platform Developer",
+    "examCode": "PL-400",
+    "category": "Power Platform",
+    "subcategory": "Development",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Power Platform makers, analysts, developers, consultants, and automation teams scaling low-code delivery.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Developer",
+    "certifications": [
+      "PL-400 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/pl-400/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-400",
+    "isFeatured": false,
+    "summary": "Build professional capability in Microsoft Power Platform Developer with official Microsoft Learn PL-400 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official PL-400 skills measured for Microsoft Power Platform Developer and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official PL-400 study guide walkthrough and role expectations",
+      "Core development workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to PL-400 objectives",
+      "Implement core development scenarios across power platform",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official PL-400 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Power Apps",
+      "Power Automate",
+      "Dataverse",
+      "Power BI",
+      "Copilot Studio"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "microsoft-power-automate-rpa-developer-pl-500",
+    "title": "Microsoft Power Automate RPA Developer",
+    "examCode": "PL-500",
+    "category": "Power Platform",
+    "subcategory": "Automation",
+    "price": 35000,
+    "rating": 4.8,
+    "audience": "Power Platform makers, analysts, developers, consultants, and automation teams scaling low-code delivery.",
+    "duration": "4 days",
+    "format": "Instructor-led cohort, hands-on labs, and public or private delivery batch",
+    "level": "Intermediate",
+    "role": "Automation Developer",
+    "certifications": [
+      "PL-500 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/pl-500/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-500",
+    "isFeatured": false,
+    "statusNote": "Microsoft Learn notes that PL-500 retires on June 30, 2026.",
+    "summary": "Build professional capability in Microsoft Power Automate RPA Developer with official Microsoft Learn PL-500 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official PL-500 skills measured for Microsoft Power Automate RPA Developer and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official PL-500 study guide walkthrough and role expectations",
+      "Core automation workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to PL-500 objectives",
+      "Implement core automation scenarios across power platform",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official PL-500 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Power Apps",
+      "Power Automate",
+      "Dataverse",
+      "Power BI",
+      "Copilot Studio"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "microsoft-power-platform-solution-architect-pl-600",
+    "title": "Microsoft Power Platform Solution Architect",
+    "examCode": "PL-600",
+    "category": "Power Platform",
+    "subcategory": "Architecture",
+    "price": 40000,
+    "rating": 4.9,
+    "audience": "Power Platform makers, analysts, developers, consultants, and automation teams scaling low-code delivery.",
+    "duration": "5 days",
+    "format": "Architect-led cohort, hands-on labs, and private enterprise delivery",
+    "level": "Advanced",
+    "role": "Solutions Architect",
+    "certifications": [
+      "PL-600 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/pl-600/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-600",
+    "isFeatured": false,
+    "statusNote": "Microsoft Learn notes that PL-600 retires on June 30, 2026.",
+    "summary": "Build professional capability in Microsoft Power Platform Solution Architect with official Microsoft Learn PL-600 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official PL-600 skills measured for Microsoft Power Platform Solution Architect and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official PL-600 study guide walkthrough and role expectations",
+      "Core architecture workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to PL-600 objectives",
+      "Implement core architecture scenarios across power platform",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official PL-600 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Prior hands-on delivery experience in the related Microsoft stack is strongly recommended.",
+      "Best suited for architects, leads, consultants, or specialist engineers handling production scenarios."
+    ],
+    "tools": [
+      "Power Apps",
+      "Power Automate",
+      "Dataverse",
+      "Power BI",
+      "Copilot Studio"
+    ],
+    "learningModes": [
+      "Architect-led bootcamp",
+      "Private enterprise immersion",
+      "Fast-track expert cohort"
+    ]
+  },
+  {
+    "slug": "power-platform-fundamentals-pl900",
+    "title": "Microsoft Power Platform Fundamentals",
+    "examCode": "PL-900",
+    "category": "Power Platform",
+    "subcategory": "Fundamentals",
+    "price": 25000,
+    "rating": 4.7,
+    "audience": "Power Platform makers, analysts, developers, consultants, and automation teams scaling low-code delivery.",
+    "duration": "2 days",
+    "format": "Foundation workshop, live online batch, and corporate starter program",
+    "level": "Beginner",
+    "role": "Fundamentals",
+    "certifications": [
+      "PL-900 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/pl-900/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900",
+    "isFeatured": false,
+    "summary": "Build professional capability in Microsoft Power Platform Fundamentals with official Microsoft Learn PL-900 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official PL-900 skills measured for Microsoft Power Platform Fundamentals and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official PL-900 study guide walkthrough and role expectations",
+      "Core fundamentals workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to PL-900 objectives",
+      "Implement core fundamentals scenarios across power platform",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official PL-900 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "No prior certification is required; basic digital or IT awareness is enough to get started.",
+      "Useful for students, freshers, and teams building structured Microsoft platform familiarity."
+    ],
+    "tools": [
+      "Power Apps",
+      "Power Automate",
+      "Dataverse",
+      "Power BI",
+      "Copilot Studio"
+    ],
+    "learningModes": [
+      "Weekend foundation batch",
+      "Corporate awareness session",
+      "College-to-career bridge program"
+    ]
+  },
+  {
+    "slug": "microsoft-cybersecurity-architect-sc-100",
+    "title": "Microsoft Cybersecurity Architect",
+    "examCode": "SC-100",
+    "category": "Security & Compliance",
+    "subcategory": "Architecture",
+    "price": 40000,
+    "rating": 4.9,
+    "audience": "Security architects, identity teams, SOC analysts, compliance leaders, and cloud security practitioners.",
+    "duration": "5 days",
+    "format": "Lab-first cohort, private security workshop, and enterprise capability program",
+    "level": "Advanced",
+    "role": "Cybersecurity Architect",
+    "certifications": [
+      "SC-100 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/sc-100/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-100",
+    "isFeatured": true,
+    "summary": "Build professional capability in Microsoft Cybersecurity Architect with official Microsoft Learn SC-100 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official SC-100 skills measured for Microsoft Cybersecurity Architect and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official SC-100 study guide walkthrough and role expectations",
+      "Core architecture workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to SC-100 objectives",
+      "Implement core architecture scenarios across security & compliance",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official SC-100 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Prior hands-on delivery experience in the related Microsoft stack is strongly recommended.",
+      "Best suited for architects, leads, consultants, or specialist engineers handling production scenarios."
+    ],
+    "tools": [
+      "Microsoft Sentinel",
+      "Microsoft Defender",
+      "Microsoft Entra ID",
+      "Microsoft Purview",
+      "Security Copilot"
+    ],
+    "learningModes": [
+      "Architect-led bootcamp",
+      "Private enterprise immersion",
+      "Fast-track expert cohort"
+    ]
+  },
+  {
+    "slug": "security-operations-analyst-sc200",
+    "title": "Microsoft Security Operations Analyst",
+    "examCode": "SC-200",
+    "category": "Security & Compliance",
+    "subcategory": "Security",
+    "price": 40000,
+    "rating": 4.9,
+    "audience": "Security architects, identity teams, SOC analysts, compliance leaders, and cloud security practitioners.",
+    "duration": "4 days",
+    "format": "Lab-first cohort, private security workshop, and enterprise capability program",
+    "level": "Intermediate",
+    "role": "Security Analyst",
+    "certifications": [
+      "SC-200 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/sc-200/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-200",
+    "isFeatured": true,
+    "summary": "Build professional capability in Microsoft Security Operations Analyst with official Microsoft Learn SC-200 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official SC-200 skills measured for Microsoft Security Operations Analyst and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official SC-200 study guide walkthrough and role expectations",
+      "Core security workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to SC-200 objectives",
+      "Implement core security scenarios across security & compliance",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official SC-200 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Microsoft Sentinel",
+      "Microsoft Defender",
+      "Microsoft Entra ID",
+      "Microsoft Purview",
+      "Security Copilot"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "microsoft-identity-and-access-administrator-sc-300",
+    "title": "Microsoft Identity and Access Administrator",
+    "examCode": "SC-300",
+    "category": "Security & Compliance",
+    "subcategory": "Identity",
+    "price": 40000,
+    "rating": 4.9,
+    "audience": "Security architects, identity teams, SOC analysts, compliance leaders, and cloud security practitioners.",
+    "duration": "4 days",
+    "format": "Lab-first cohort, private security workshop, and enterprise capability program",
+    "level": "Intermediate",
+    "role": "Identity Administrator",
+    "certifications": [
+      "SC-300 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/sc-300/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-300",
+    "isFeatured": false,
+    "summary": "Build professional capability in Microsoft Identity and Access Administrator with official Microsoft Learn SC-300 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official SC-300 skills measured for Microsoft Identity and Access Administrator and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official SC-300 study guide walkthrough and role expectations",
+      "Core identity workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to SC-300 objectives",
+      "Implement core identity scenarios across security & compliance",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official SC-300 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Microsoft Sentinel",
+      "Microsoft Defender",
+      "Microsoft Entra ID",
+      "Microsoft Purview",
+      "Security Copilot"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "administering-information-security-in-microsoft-365-sc-401",
+    "title": "Administering Information Security in Microsoft 365",
+    "examCode": "SC-401",
+    "category": "Security & Compliance",
+    "subcategory": "Information Protection",
+    "price": 40000,
+    "rating": 4.9,
+    "audience": "Security architects, identity teams, SOC analysts, compliance leaders, and cloud security practitioners.",
+    "duration": "4 days",
+    "format": "Lab-first cohort, private security workshop, and enterprise capability program",
+    "level": "Intermediate",
+    "role": "Information Security Administrator",
+    "certifications": [
+      "SC-401 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/sc-401/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-401",
+    "isFeatured": false,
+    "summary": "Build professional capability in Administering Information Security in Microsoft 365 with official Microsoft Learn SC-401 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official SC-401 skills measured for Administering Information Security in Microsoft 365 and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official SC-401 study guide walkthrough and role expectations",
+      "Core information protection workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to SC-401 objectives",
+      "Implement core information protection scenarios across security & compliance",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official SC-401 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Working familiarity with the related Microsoft platform or business process is recommended.",
+      "Comfort with administration, development, analytics, or functional delivery workflows will help you move faster."
+    ],
+    "tools": [
+      "Microsoft Sentinel",
+      "Microsoft Defender",
+      "Microsoft Entra ID",
+      "Microsoft Purview",
+      "Security Copilot"
+    ],
+    "learningModes": [
+      "Weekday lab cohort",
+      "Weekend certification batch",
+      "Private team delivery"
+    ]
+  },
+  {
+    "slug": "implementing-end-to-end-security-controls-for-cloud-and-ai-workloads-sc-500",
+    "title": "Implementing End-to-End Security Controls for Cloud and AI Workloads",
+    "examCode": "SC-500",
+    "category": "Security & Compliance",
+    "subcategory": "Security",
+    "price": 40000,
+    "rating": 4.9,
+    "audience": "Security architects, identity teams, SOC analysts, compliance leaders, and cloud security practitioners.",
+    "duration": "5 days",
+    "format": "Lab-first cohort, private security workshop, and enterprise capability program",
+    "level": "Advanced",
+    "role": "Security Engineer",
+    "certifications": [
+      "SC-500 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/sc-500/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500",
+    "isFeatured": false,
+    "summary": "Build professional capability in Implementing End-to-End Security Controls for Cloud and AI Workloads with official Microsoft Learn SC-500 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official SC-500 skills measured for Implementing End-to-End Security Controls for Cloud and AI Workloads and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official SC-500 study guide walkthrough and role expectations",
+      "Core security workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to SC-500 objectives",
+      "Implement core security scenarios across security & compliance",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official SC-500 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "Prior hands-on delivery experience in the related Microsoft stack is strongly recommended.",
+      "Best suited for architects, leads, consultants, or specialist engineers handling production scenarios."
+    ],
+    "tools": [
+      "Microsoft Sentinel",
+      "Microsoft Defender",
+      "Microsoft Entra ID",
+      "Microsoft Purview",
+      "Security Copilot"
+    ],
+    "learningModes": [
+      "Architect-led bootcamp",
+      "Private enterprise immersion",
+      "Fast-track expert cohort"
+    ]
+  },
+  {
+    "slug": "security-compliance-identity-fundamentals-sc900",
+    "title": "Microsoft Security, Compliance, and Identity Fundamentals",
+    "examCode": "SC-900",
+    "category": "Security & Compliance",
+    "subcategory": "Fundamentals",
+    "price": 25000,
+    "rating": 4.7,
+    "audience": "Security architects, identity teams, SOC analysts, compliance leaders, and cloud security practitioners.",
+    "duration": "2 days",
+    "format": "Foundation workshop, live online batch, and corporate starter program",
+    "level": "Beginner",
+    "role": "Fundamentals",
+    "certifications": [
+      "SC-900 exam readiness",
+      "Microsoft Learn study guide"
+    ],
+    "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/sc-900/",
+    "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900",
+    "isFeatured": false,
+    "summary": "Build professional capability in Microsoft Security, Compliance, and Identity Fundamentals with official Microsoft Learn SC-900 study-guide alignment, hands-on delivery scenarios, and structured certification readiness support.",
+    "outcomes": [
+      "Understand the official SC-900 skills measured for Microsoft Security, Compliance, and Identity Fundamentals and the decision areas that matter most in delivery.",
+      "Build practical delivery confidence with guided labs, architecture reviews, and scenario-based walkthroughs.",
+      "Move toward certification readiness with a clearer plan for projects, interviews, and role progression."
+    ],
+    "modules": [
+      "Official SC-900 study guide walkthrough and role expectations",
+      "Core fundamentals workflows, platform services, and implementation patterns",
+      "Hands-on labs, troubleshooting patterns, governance checkpoints, and delivery reviews",
+      "Practice assessment strategy, revision plan, and certification readiness sprint"
+    ],
+    "skillsMeasured": [
+      "Map business and technical requirements to SC-900 objectives",
+      "Implement core fundamentals scenarios across security & compliance",
+      "Secure, monitor, troubleshoot, and optimize production-oriented workflows",
+      "Prepare confidently for the official SC-900 Microsoft Learn assessment"
+    ],
+    "prerequisites": [
+      "No prior certification is required; basic digital or IT awareness is enough to get started.",
+      "Useful for students, freshers, and teams building structured Microsoft platform familiarity."
+    ],
+    "tools": [
+      "Microsoft Sentinel",
+      "Microsoft Defender",
+      "Microsoft Entra ID",
+      "Microsoft Purview",
+      "Security Copilot"
+    ],
+    "learningModes": [
+      "Weekend foundation batch",
+      "Corporate awareness session",
+      "College-to-career bridge program"
+    ]
+  }
+]

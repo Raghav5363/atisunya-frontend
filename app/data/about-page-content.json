@@ -1,0 +1,126 @@
+{
+  "hero": {
+    "eyebrow": "About AtiSunya EduTech",
+    "title": "We help learners, teams, and institutions turn Microsoft learning into visible capability.",
+    "description": "AtiSunya EduTech is built around a simple idea: a professional training company should not only teach courses, it should help people choose the right track, understand the level, move through the training cleanly, and leave with stronger delivery confidence.",
+    "primaryCta": {
+      "label": "View Course Catalog",
+      "href": "/courses"
+    },
+    "secondaryCta": {
+      "label": "Explore Training Models",
+      "href": "/training"
+    },
+    "stats": [
+      {
+        "value": "21",
+        "label": "Microsoft-aligned course offerings structured on the site"
+      },
+      {
+        "value": "7",
+        "label": "Training formats for individuals, corporates, leaders, and academic partners"
+      },
+      {
+        "value": "5",
+        "label": "Capability pillars across Azure, Security, Data, AI, Power Platform, and Business Apps"
+      },
+      {
+        "value": "1",
+        "label": "Unified learner journey from discovery to cart, advisory, and checkout"
+      }
+    ]
+  },
+  "story": {
+    "eyebrow": "How We Think",
+    "title": "A strong edutech brand needs better structure than random course cards and generic inquiry pages.",
+    "description": "AtiSunya is positioned as a Microsoft-focused learning and capability partner with clearer course architecture, cleaner training segmentation, and a more reliable learner experience across content, actions, and delivery intent.",
+    "highlights": [
+      "Microsoft Learn study-guide aligned course architecture",
+      "Separate treatment for courses, training programs, and enterprise academy models",
+      "Working add-to-cart, buy now, and consultation request flows"
+    ]
+  },
+  "reasons": {
+    "eyebrow": "Why Teams Choose Us",
+    "title": "Credibility comes from structure, clarity, and how easily a visitor can act on what they see.",
+    "description": "These are the value signals a professional Microsoft training website needs to communicate, and they guide how AtiSunya is positioned.",
+    "items": [
+      {
+        "title": "Role-Based Microsoft Focus",
+        "description": "The catalog is organized around real Azure, Data, AI, Security, Power Platform, Microsoft 365, and Dynamics pathways rather than vague generic topics."
+      },
+      {
+        "title": "Professional Information Architecture",
+        "description": "Each course is listed with exam code, level, price, summary, skills covered, prerequisites, learning modes, and official study-guide references."
+      },
+      {
+        "title": "Clear Training Segmentation",
+        "description": "Corporate programs, certification bootcamps, trainer enablement, public batches, and executive workshops are separated so buyers can choose faster."
+      },
+      {
+        "title": "Better Buyer Journey",
+        "description": "Visitors can move from discovery to add-to-cart, buy now, or consultation forms without losing the context of the course or program they selected."
+      },
+      {
+        "title": "Enterprise-Friendly Positioning",
+        "description": "Pages now support both individual learners and corporate sponsors with the right mix of structure, delivery language, and capability-building intent."
+      },
+      {
+        "title": "Scalable Foundation for Growth",
+        "description": "Because the content is data-driven and organized, new courses, batches, categories, and program pages can now be added more cleanly over time."
+      }
+    ]
+  },
+  "glance": {
+    "eyebrow": "AtiSunya At A Glance",
+    "title": "The site is designed to show what we teach, how we deliver it, and what actions a visitor can take next.",
+    "description": "Instead of forcing all visitors into one generic contact path, AtiSunya now communicates structured learning choices and aligned actions.",
+    "focusAreas": [
+      {
+        "title": "Course Catalog",
+        "description": "Role-based Microsoft courses with professional cards, detail pages, official links, pricing, and training context."
+      },
+      {
+        "title": "Training Programs",
+        "description": "Corporate academies, public batches, bootcamps, lab immersions, executive briefings, and trainer enablement tracks."
+      },
+      {
+        "title": "Conversion Flow",
+        "description": "Cart, buy now, booking, and inquiry flows are structured to support both self-sponsored learners and enterprise buyers."
+      }
+    ],
+    "operatingModel": [
+      {
+        "title": "Discover",
+        "description": "Search the catalog by category, role, level, and Microsoft exam path."
+      },
+      {
+        "title": "Select",
+        "description": "Add relevant courses to cart, compare training models, or shortlist for a corporate discussion."
+      },
+      {
+        "title": "Act",
+        "description": "Move into inquiry, consultation booking, or a buy-now workflow with cleaner continuity."
+      }
+    ]
+  },
+  "missionVision": {
+    "eyebrow": "Our Direction",
+    "title": "We want technical learning websites to feel as capable and trustworthy as the training they promise.",
+    "mission": "To help learners, teams, and institutions build Microsoft capability through clearer learning architecture, practical training design, and action-ready digital experiences that support real decisions.",
+    "vision": "To grow AtiSunya EduTech into a trusted Microsoft-focused skilling brand where course quality, website structure, advisory flow, and enterprise relevance all work together instead of in isolation."
+  },
+  "cta": {
+    "eyebrow": "Ready To Start",
+    "title": "If you already know the role, the course, or the team objective, we can take the next step from here.",
+    "description": "Explore the catalog, shortlist programs, add items to cart, or request a consultation for the right Microsoft training pathway.",
+    "primaryCta": {
+      "label": "Open Courses",
+      "href": "/courses"
+    },
+    "secondaryCta": {
+      "label": "Talk to AtiSunya",
+      "href": "/contact?intent=general-enquiry&source=about-cta"
+    }
+  }
+}

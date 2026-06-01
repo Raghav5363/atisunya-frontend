@@ -1,0 +1,30 @@
+[
+  {
+    "title": "AZ-104 Azure Administrator Weekend Cohort",
+    "dateLabel": "Starts 18 May",
+    "format": "Weekend live online",
+    "audience": "Administrators and cloud support teams",
+    "href": "/courses/azure-administrator-az104"
+  },
+  {
+    "title": "Corporate Academy Discovery Bootcamp",
+    "dateLabel": "Starts 25 May",
+    "format": "Private team batch",
+    "audience": "Automation champions and app makers",
+    "href": "/training/corporate-academy-programs"
+  },
+  {
+    "title": "SC-200 Security Operations Readiness Track",
+    "dateLabel": "Starts 01 June",
+    "format": "Evening cohort",
+    "audience": "Cloud operations and platform engineering teams",
+    "href": "/courses/security-operations-analyst-sc200"
+  },
+  {
+    "title": "MCT and Faculty Enablement Sprint",
+    "dateLabel": "Starts 08 June",
+    "format": "Mentored cohort",
+    "audience": "Internal trainers, faculty, and future instructors",
+    "href": "/training/trainer-faculty-enablement"
+  }
+]

@@ -1,0 +1,376 @@
+[
+  {
+    "slug": "corporate-academy-programs",
+    "title": "Corporate Academy Programs",
+    "category": "Corporate Training",
+    "summary": "Structured Microsoft skilling programs for enterprise teams, consulting practices, delivery units, and transformation initiatives.",
+    "intro": "This format is built for organizations that need more than one isolated workshop. We map roles, priorities, certification targets, and project timelines into a staged learning program with reporting checkpoints and delivery flexibility.",
+    "audience": "L&D teams, IT departments, delivery organizations, consulting practices, and center-of-excellence teams.",
+    "delivery": "Private cohorts, role-based tracks, blended live delivery, and leadership checkpoints",
+    "durationOptions": [
+      "2-week sprint",
+      "4-week academy",
+      "8-week multi-role capability plan"
+    ],
+    "startingPrice": "Custom enterprise pricing",
+    "highlights": [
+      "Role-mapped learning journeys across Azure, Security, Power Platform, Data, and Modern Work",
+      "Weekly progress reviews with cohort health and stakeholder visibility",
+      "Designed for certification alignment, project readiness, or platform adoption"
+    ],
+    "outcomes": [
+      "Structured capability plans for infrastructure, data, security, and application teams",
+      "Cleaner alignment between learning investment and business outcomes",
+      "Consistent delivery standards across batches, locations, and role groups"
+    ],
+    "agenda": [
+      "Discovery workshop and current-state assessment",
+      "Role mapping and track finalization",
+      "Live delivery with labs, checkpoints, and office hours",
+      "Leadership review with next-step roadmap"
+    ],
+    "deliverables": [
+      "Role-based learning roadmap",
+      "Published batch calendar",
+      "Lab guidance and mentor checkpoints",
+      "Stakeholder summary and recommendations"
+    ],
+    "idealFor": [
+      "Cloud modernization programs",
+      "Data and analytics enablement plans",
+      "Managed L&D academies for Microsoft capability growth"
+    ],
+    "deliveryModes": [
+      "Virtual live delivery",
+      "Onsite classroom delivery",
+      "Hybrid delivery with lab support"
+    ],
+    "relatedCourses": [
+      "azure-administrator-az104",
+      "azure-solutions-architect-az305",
+      "azure-data-engineering-dp203",
+      "microsoft-365-administrator-ms102"
+    ]
+  },
+  {
+    "slug": "certification-bootcamps",
+    "title": "Certification Bootcamps",
+    "category": "Certification Tracks",
+    "summary": "Fast, focused certification preparation tracks with exam-aligned labs, revision plans, and implementation context.",
+    "intro": "These bootcamps are designed for professionals who want visible progress in a shorter timeline. The structure combines study-guide coverage, practical labs, exam discussion patterns, and guided revision so preparation does not feel scattered.",
+    "audience": "Working professionals, career switchers, internal teams targeting certification milestones, and consultants preparing for Microsoft exams.",
+    "delivery": "4-day to 6-day bootcamps, revision sessions, mock discussions, and guided labs",
+    "durationOptions": [
+      "2-day fundamentals sprint",
+      "4-day associate bootcamp",
+      "5-day expert prep track"
+    ],
+    "startingPrice": "Starts at INR 12,999",
+    "highlights": [
+      "Mapped to Microsoft Learn study guides and skill areas",
+      "Ideal for AZ, DP, AI, PL, SC, MS, and MB role-based preparation",
+      "Useful for both individuals and corporate capability goals"
+    ],
+    "outcomes": [
+      "Clearer exam readiness and focused last-mile preparation",
+      "Stronger concept retention through scenario-driven labs",
+      "Better confidence to schedule and clear Microsoft certification exams"
+    ],
+    "agenda": [
+      "Exam objective mapping and readiness review",
+      "High-priority concept and lab sessions",
+      "Revision, Q&A, and exam strategy discussions",
+      "Follow-up recommendations and practice plan"
+    ],
+    "deliverables": [
+      "Study-plan checklist",
+      "Practice guidance by exam skill area",
+      "Trainer feedback on weak areas",
+      "Next-certification pathway suggestions"
+    ],
+    "idealFor": [
+      "Professionals preparing for Microsoft exams in limited time",
+      "Internal teams working toward certification commitments",
+      "Individuals who want structure rather than self-study chaos"
+    ],
+    "deliveryModes": [
+      "Weekend live batches",
+      "Weekday intensive bootcamps",
+      "Private team certification prep"
+    ],
+    "relatedCourses": [
+      "azure-fundamentals-az900",
+      "azure-administrator-az104",
+      "devops-engineer-az400",
+      "power-bi-data-analyst-pl300",
+      "azure-ai-engineer-ai102"
+    ]
+  },
+  {
+    "slug": "weekend-public-batches",
+    "title": "Weekend and Public Batches",
+    "category": "Public Cohorts",
+    "summary": "Open-enrollment Microsoft training for professionals who want live guidance with a schedule that fits around work.",
+    "intro": "Weekend and public cohorts balance structure and flexibility. Learners join scheduled batches, get peer momentum, and move through guided labs without the pressure of a private enterprise commitment.",
+    "audience": "Individual learners, working professionals, career transition candidates, and self-sponsored upskillers.",
+    "delivery": "Weekend classes, evening sessions, live doubt-clearing, and cohort accountability",
+    "durationOptions": [
+      "2 weekends",
+      "4 weekends",
+      "6-week role-based pathway"
+    ],
+    "startingPrice": "Starts at INR 12,999",
+    "highlights": [
+      "Published schedules with clear milestone-based progression",
+      "Good fit for AZ-900, AZ-104, PL-300, AI-900, and MS-900 pathways",
+      "Simple starting point for learners building a long-term Microsoft path"
+    ],
+    "outcomes": [
+      "A guided learning journey without disrupting work schedules",
+      "Peer support and trainer visibility throughout the batch",
+      "Visible momentum toward certification or role transition"
+    ],
+    "agenda": [
+      "Batch onboarding and prerequisite briefing",
+      "Weekend live sessions with guided labs",
+      "Assignments and review checkpoints",
+      "Completion support and next-course guidance"
+    ],
+    "deliverables": [
+      "Cohort calendar",
+      "Session recaps or references",
+      "Trainer checkpoints",
+      "Progress-based next-step recommendations"
+    ],
+    "idealFor": [
+      "Learners balancing jobs and upskilling",
+      "Professionals testing a new Microsoft role path",
+      "Individuals who want a lower-friction entry point"
+    ],
+    "deliveryModes": [
+      "Weekend cohort",
+      "Evening live sessions",
+      "Virtual public batch"
+    ],
+    "relatedCourses": [
+      "azure-fundamentals-az900",
+      "azure-administrator-az104",
+      "power-bi-data-analyst-pl300",
+      "microsoft-365-fundamentals-ms900"
+    ]
+  },
+  {
+    "slug": "trainer-faculty-enablement",
+    "title": "Trainer and Faculty Enablement",
+    "category": "Trainer Enablement",
+    "summary": "Programs for faculty, MCT aspirants, internal trainers, and learning teams who need stronger Microsoft delivery capability.",
+    "intro": "This line is designed for people who will teach, facilitate, mentor, or run internal academies. The focus goes beyond content knowledge into delivery structure, session design, learner engagement, and repeatable training quality.",
+    "audience": "Faculty members, institutional trainers, internal enablement teams, and trainer-pathway candidates.",
+    "delivery": "Mentored cohorts, facilitation coaching, micro-teaching practice, and delivery reviews",
+    "durationOptions": [
+      "2-day trainer orientation",
+      "4-week trainer pathway",
+      "6-week faculty enablement plan"
+    ],
+    "startingPrice": "Starts at INR 18,999",
+    "highlights": [
+      "Supports Microsoft-aligned classroom and cohort delivery",
+      "Useful for MCT-style readiness and institutional faculty development",
+      "Focuses on session quality, content framing, and learner confidence"
+    ],
+    "outcomes": [
+      "More structured and learner-friendly technical facilitation",
+      "Cleaner program delivery across internal or academic environments",
+      "Better trainer confidence for labs, Q&A, and technical storytelling"
+    ],
+    "agenda": [
+      "Trainer baseline and audience mapping",
+      "Session design and content-flow coaching",
+      "Delivery practice with mentor feedback",
+      "Program review and follow-through coaching"
+    ],
+    "deliverables": [
+      "Trainer development roadmap",
+      "Facilitation playbook",
+      "Delivery feedback loops",
+      "Recommended technical pathway for future batches"
+    ],
+    "idealFor": [
+      "Colleges building Microsoft programs",
+      "Companies enabling internal instructors",
+      "Aspiring trainers building Microsoft-aligned teaching capability"
+    ],
+    "deliveryModes": [
+      "Mentored cohort",
+      "Faculty workshop",
+      "Private internal academy support"
+    ],
+    "relatedCourses": [
+      "azure-fundamentals-az900",
+      "power-platform-fundamentals-pl900",
+      "microsoft-365-fundamentals-ms900",
+      "azure-ai-fundamentals-ai900"
+    ]
+  },
+  {
+    "slug": "executive-ai-cloud-briefings",
+    "title": "Executive AI and Cloud Briefings",
+    "category": "Leadership Advisory",
+    "summary": "Decision-focused sessions for leaders exploring Azure, Fabric, Copilot, security, and digital transformation priorities.",
+    "intro": "Executive briefings are concise and business-aligned. They help sponsors understand technology options, risks, quick wins, and capability implications before larger investments or training rollouts are approved.",
+    "audience": "Business leaders, delivery heads, transformation sponsors, and L&D decision makers.",
+    "delivery": "Leadership briefings, roadmap workshops, and focused advisory sessions",
+    "durationOptions": [
+      "90-minute executive briefing",
+      "Half-day roadmap workshop",
+      "1-day stakeholder alignment session"
+    ],
+    "startingPrice": "Custom advisory pricing",
+    "highlights": [
+      "Built for strategy and decision support, not deep technical overload",
+      "Helps align Microsoft platform choices with business use cases",
+      "Good precursor to enterprise academy or pilot-based enablement"
+    ],
+    "outcomes": [
+      "Clearer direction on Azure, AI, analytics, and workplace priorities",
+      "Better stakeholder alignment before committing to large skilling programs",
+      "A practical capability roadmap for leaders and sponsors"
+    ],
+    "agenda": [
+      "Business context and transformation goals",
+      "Capability overview across Azure, AI, Security, Fabric, and Modern Work",
+      "Risk, readiness, and prioritization discussion",
+      "Recommended learning or pilot roadmap"
+    ],
+    "deliverables": [
+      "Briefing summary",
+      "Priority recommendation map",
+      "Suggested pilot or academy options",
+      "Stakeholder-ready action points"
+    ],
+    "idealFor": [
+      "Leaders evaluating Microsoft investments",
+      "Sponsors planning AI or cloud capability initiatives",
+      "Organizations preparing for enterprise training rollouts"
+    ],
+    "deliveryModes": [
+      "Virtual executive briefing",
+      "Boardroom workshop",
+      "Hybrid sponsor alignment session"
+    ],
+    "relatedCourses": [
+      "azure-solutions-architect-az305",
+      "fabric-analytics-engineer-dp600",
+      "azure-ai-engineer-ai102",
+      "microsoft-365-administrator-ms102"
+    ]
+  },
+  {
+    "slug": "project-based-labs-and-immersions",
+    "title": "Project-Based Labs and Immersions",
+    "category": "Hands-on Delivery",
+    "summary": "Scenario-driven lab programs for teams moving from learning theory into implementation, operations, and rollout execution.",
+    "intro": "When teams already know the basics, they often need guided execution rather than another lecture. These immersions use architecture reviews, environment walkthroughs, and scenario-based tasks to close the gap between knowing and doing.",
+    "audience": "Engineering teams, platform teams, implementation units, migration squads, and operations teams.",
+    "delivery": "Lab-first sessions, implementation walkthroughs, architecture reviews, and scenario-based coaching",
+    "durationOptions": [
+      "2-day lab immersion",
+      "1-week implementation sprint",
+      "3-week project-linked enablement"
+    ],
+    "startingPrice": "Custom implementation-linked pricing",
+    "highlights": [
+      "High hands-on density with guided troubleshooting and design discussion",
+      "Best suited for migration, platform, analytics, or security execution teams",
+      "Can be aligned to real customer workloads or reference environments"
+    ],
+    "outcomes": [
+      "Faster movement from awareness to delivery execution",
+      "Improved confidence around deployment, troubleshooting, and architecture choices",
+      "Reusable implementation patterns for project teams"
+    ],
+    "agenda": [
+      "Use-case selection and environment planning",
+      "Guided lab execution and scenario walkthroughs",
+      "Troubleshooting and design review sessions",
+      "Wrap-up on operational patterns and handoff recommendations"
+    ],
+    "deliverables": [
+      "Scenario-driven lab plan",
+      "Implementation checkpoints",
+      "Architecture feedback notes",
+      "Actionable next-step recommendations"
+    ],
+    "idealFor": [
+      "Teams preparing for go-live or migration waves",
+      "Data and cloud teams needing deeper practical confidence",
+      "Security or DevOps groups standardizing delivery practices"
+    ],
+    "deliveryModes": [
+      "Lab-first virtual delivery",
+      "Onsite immersion",
+      "Hybrid architecture + lab workshop"
+    ],
+    "relatedCourses": [
+      "azure-solutions-architect-az305",
+      "azure-network-engineer-az700",
+      "devops-engineer-az400",
+      "azure-data-engineering-dp203",
+      "security-operations-analyst-sc200"
+    ]
+  },
+  {
+    "slug": "university-skilling-and-placement-readiness",
+    "title": "University Skilling and Placement Readiness",
+    "category": "Academic Partnerships",
+    "summary": "Microsoft role-based and fundamentals programs for colleges, universities, and student communities aiming at career readiness.",
+    "intro": "Academic skilling programs combine fundamentals, role awareness, instructor support, and career-relevant learning pathways so institutions can present a stronger placement and industry-readiness story.",
+    "audience": "Universities, engineering colleges, faculty teams, training and placement cells, and student clubs.",
+    "delivery": "Semester-aligned cohorts, faculty support, placement-focused bootcamps, and certification awareness sessions",
+    "durationOptions": [
+      "Short bootcamp",
+      "Semester cohort",
+      "Multi-track campus academy"
+    ],
+    "startingPrice": "Custom academic partnership pricing",
+    "highlights": [
+      "Good fit for AZ-900, AI-900, DP-900, PL-900, and MS-900 pathways",
+      "Can include faculty enablement and placement-cell orientation",
+      "Balances certification familiarity with broader employability outcomes"
+    ],
+    "outcomes": [
+      "Stronger student readiness for cloud, data, AI, and low-code pathways",
+      "Cleaner Microsoft track visibility for institutions and placement teams",
+      "More structured industry alignment across skilling initiatives"
+    ],
+    "agenda": [
+      "Academic objective mapping and batch planning",
+      "Foundation or role-based delivery sessions",
+      "Practice support and checkpoint reviews",
+      "Certification and career-pathway guidance"
+    ],
+    "deliverables": [
+      "Cohort plan and rollout calendar",
+      "Faculty coordination support",
+      "Learner progress checkpoints",
+      "Suggested advanced pathways for interested students"
+    ],
+    "idealFor": [
+      "Colleges launching Microsoft-focused career tracks",
+      "Placement cells wanting stronger cloud and AI readiness",
+      "Faculty teams building practical digital skilling programs"
+    ],
+    "deliveryModes": [
+      "Campus batch delivery",
+      "Hybrid faculty + student cohort",
+      "Virtual placement-readiness workshop"
+    ],
+    "relatedCourses": [
+      "azure-fundamentals-az900",
+      "azure-data-fundamentals-dp900",
+      "azure-ai-fundamentals-ai900",
+      "power-platform-fundamentals-pl900",
+      "microsoft-365-fundamentals-ms900"
+    ]
+  }
+]

@@ -1,0 +1,182 @@
+{
+  "branding": {
+    "name": "AtiSunya EduTech",
+    "tagline": "Microsoft certification, corporate skilling, and delivery-ready capability building",
+    "logoUrl": "/atisunya-logo.png"
+  },
+  "contact": {
+    "email": "info@atisunya.co",
+    "primaryPhone": "+91-80-8181-0673",
+    "secondaryPhone": "+91-82-9915-6511",
+    "address": "AtiSunya Pvt. Ltd., A-522 Tower-A, Logix Technova, Sector 132, Noida 201309, India"
+  },
+  "navigation": [
+    { "label": "Home", "href": "/" },
+    { "label": "About", "href": "/about" },
+    { "label": "Courses", "href": "/courses" },
+    { "label": "Training", "href": "/training" },
+    { "label": "Contact", "href": "/contact" },
+    { "label": "Cart", "href": "/cart" }
+  ],
+  "hero": {
+    "eyebrow": "Microsoft Learn aligned courses, enterprise training models, secure checkout, and role-based credential pathways",
+    "title": "A professional Microsoft training website for certifications, corporate academies, role-based skilling, and real delivery readiness.",
+    "description": "Explore Azure, Security, Data, AI, GitHub, Power Platform, Microsoft 365, Copilot, Endpoint, and Dynamics 365 programs with official study-guide alignment, structured pages, working cart flow, and enterprise training options.",
+    "primaryCta": {
+      "label": "Explore Courses",
+      "href": "/courses"
+    },
+    "secondaryCta": {
+      "label": "Book a Consultation",
+      "href": "/contact?intent=book-slot&source=homepage-hero"
+    },
+    "highlights": [
+      "65 Microsoft study-guide tracks",
+      "7 structured training formats",
+      "Cart, buy now, and advisory delivery"
+    ],
+    "slides": [
+      {
+        "badge": "Role-Based Courses",
+        "title": "Microsoft courses built around real exam pathways.",
+        "description": "Explore AB, AI, AZ, DP, GH, MB, MD, MS, PL, and SC tracks with structured pricing, clean listings, and direct enrollment actions.",
+        "image": "/hero-premium-certification.png",
+        "imagePosition": "center center",
+        "href": "/courses"
+      },
+      {
+        "badge": "Corporate Skilling",
+        "title": "Structured training formats for teams and institutions.",
+        "description": "Private batches, public cohorts, leadership briefings, trainer enablement, and project-based lab immersions.",
+        "image": "/hero-premium-corporate.png",
+        "imagePosition": "center center",
+        "href": "/training"
+      },
+      {
+        "badge": "Consultation + Checkout",
+        "title": "Professional enquiry, cart, and checkout journeys.",
+        "description": "Move from course discovery to booking, consultation, and payment through a cleaner action-first flow.",
+        "image": "/hero-premium-workspace.png",
+        "imagePosition": "center center",
+        "href": "/cart"
+      }
+    ],
+    "stats": [
+      { "value": "65", "label": "Microsoft-aligned study-guide offerings listed across the catalog" },
+      { "value": "7", "label": "Training models for individuals, teams, leadership, and academic partners" },
+      { "value": "10", "label": "Credential families spanning AB, AI, AZ, DP, GH, MB, MD, MS, PL, and SC tracks" }
+    ]
+  },
+  "partnerStrip": [
+    "Azure Fundamentals",
+    "Azure Administrator",
+    "Azure Architect",
+    "DevOps Engineer",
+    "Fabric Analytics",
+    "Azure AI Engineer",
+    "Security Operations",
+    "Power BI Analyst",
+    "Microsoft 365 Admin",
+    "Dynamics 365 Fundamentals"
+  ],
+  "capabilities": [
+    {
+      "title": "Study-Guide Aligned Course Pages",
+      "description": "Every major course page is structured around Microsoft Learn study guide alignment, level clarity, skills covered, and certification focus."
+    },
+    {
+      "title": "Enterprise Training Formats",
+      "description": "The site now separates public courses from academy programs, bootcamps, faculty enablement, project immersions, and executive briefings."
+    },
+    {
+      "title": "Action-Ready Website Flow",
+      "description": "Visitors can discover tracks, compare options, add items to cart, request consultations, and move toward buy-now journeys with less friction."
+    }
+  ],
+  "deliverySteps": [
+    {
+      "title": "Choose the right track",
+      "description": "Browse the Microsoft catalog by category, role, exam code, level, or training model."
+    },
+    {
+      "title": "Plan the delivery model",
+      "description": "Pick between weekend batches, bootcamps, private corporate delivery, or longer academy programs."
+    },
+    {
+      "title": "Move to checkout or advisory",
+      "description": "Use add-to-cart, buy now, or consultation forms depending on how ready the learner or team already is."
+    }
+  ],
+  "corporatePrograms": [
+    {
+      "title": "Corporate academies",
+      "description": "Role-based skilling plans for teams, departments, and delivery units."
+    },
+    {
+      "title": "Certification bootcamps",
+      "description": "Fast exam-focused Microsoft tracks with labs and revision support."
+    },
+    {
+      "title": "Project immersions",
+      "description": "Hands-on lab journeys for implementation, migration, analytics, and security teams."
+    }
+  ],
+  "technologyTracks": [
+    {
+      "title": "Azure Infrastructure and Security",
+      "description": "Fundamentals, administration, architecture, networking, DevOps, and cloud security paths."
+    },
+    {
+      "title": "Data, Analytics, and AI",
+      "description": "Azure data, Fabric analytics, Power BI, AI fundamentals, and Azure AI implementation tracks."
+    },
+    {
+      "title": "Power Platform, Modern Work, GitHub, and Dynamics",
+      "description": "Low-code automation, Microsoft 365 administration, GitHub enablement, endpoint readiness, and business applications pathways."
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "The site now feels like a serious training business. Course listings are clearer, categories make sense, and the user journey from discovery to checkout feels much stronger.",
+      "name": "Ankit Sharma",
+      "role": "Practice Head, Cloud Delivery"
+    },
+    {
+      "quote": "What stood out was the structure: study-guide aligned course pages, enterprise training formats, and forms that actually help a learner or sponsor move forward.",
+      "name": "Neha Bansal",
+      "role": "Learning and Development Manager"
+    },
+    {
+      "quote": "The catalog presentation is professional enough for both public learners and corporate teams. It now looks like a proper Microsoft-focused edutech website.",
+      "name": "Rohit Khanna",
+      "role": "Consulting Partner"
+    }
+  ],
+  "footer": {
+    "summary": "AtiSunya EduTech is a Microsoft-focused learning brand offering certification-aligned courses, enterprise training programs, trainer enablement, and project-ready capability development across cloud, data, AI, security, low-code, and business apps.",
+    "links": [
+      { "label": "Home", "href": "/" },
+      { "label": "About", "href": "/about" },
+      { "label": "Courses", "href": "/courses" },
+      { "label": "Training", "href": "/training" },
+      { "label": "Contact", "href": "/contact" },
+      { "label": "Cart", "href": "/cart" },
+      { "label": "Learner Dashboard", "href": "/dashboard" }
+    ],
+    "serviceLinks": [
+      { "label": "Azure Administrator AZ-104", "href": "/courses/azure-administrator-az104" },
+      { "label": "Azure Architect AZ-305", "href": "/courses/azure-solutions-architect-az305" },
+      { "label": "Power BI PL-300", "href": "/courses/power-bi-data-analyst-pl300" },
+      { "label": "Azure AI Engineer AI-102", "href": "/courses/azure-ai-engineer-ai102" },
+      { "label": "Corporate Academy Programs", "href": "/training/corporate-academy-programs" },
+      { "label": "Project-Based Lab Immersions", "href": "/training/project-based-labs-and-immersions" }
+    ],
+    "policyLinks": [
+      { "label": "Terms and Conditions", "href": "/terms-and-conditions" },
+      { "label": "Cancellation and Refund Policy", "href": "/cancellation-refund-policy" },
+      { "label": "Privacy Policy", "href": "/privacy-policy" },
+      { "label": "Shipping and Exchange Policy", "href": "/shipping-exchange-policy" },
+      { "label": "Contact Us", "href": "/contact" }
+    ]
+  }
+}
